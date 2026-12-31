@@ -8,10 +8,12 @@ Round 1 has no learned state: the creator picks words freely (the baseline).
 """
 import json
 import re
+import time
 
 from . import grid as G
 from . import learner
-from .config import MAX_LEN, MIN_LEN, N_WORDS, TARGET, TOPICS
+from .config import MAX_LEN, MIN_LEN, N_WORDS, PERSONAS, TARGET, TOPICS
+from .player import BODY_CHARS as PLAYER_BODY_CHARS
 
 START_GUIDELINES = [
     "Every clue must state a fact from the article it comes from, in your own words.",
@@ -81,32 +83,110 @@ Return JSON: {{"entries": [{{"article": "<id>", "answer": "<WORD>", "clue": "<cl
     return out
 
 
-def make_puzzle(llm, state, articles, date, puzzle_id, seed=0):
-    cands = candidates(llm, articles, state["guidelines"])
-    available = {}
+def probe(llm, cands, articles):
+    """The creator test-solves its own clues, blind (clue and letter count only, no crossings).
+
+    probe_in:  seeing the full articles of the word's own topic plus all headlines
+               (what a fan of that topic sees);
+    probe_out: seeing only the day's headlines (what everyone else sees).
+    The learner then learns how far each result predicts a real persona's solve."""
+    heads = "\n".join(f"- {a['title']}" for a in articles)
+
+    def ask(context, group):
+        if not group:
+            return {}
+        clues = "\n".join(f"k{i}: {c['clue']} ({len(c['answer'])} letters)" for i, c in enumerate(group))
+        prompt = f"""TASK: PROBE
+You are test-solving crossword clues. Use only what is written below and ordinary general
+knowledge. For each clue give a one-word answer of exactly that many letters, or "" if you
+have no real idea. Don't guess wildly.
+
+WHAT YOU READ:
+{context}
+
+CLUES:
+{clues}
+
+Return JSON: {{"answers": {{"k0": "<WORD or empty>", "k1": "..."}}}}"""
+        got = llm.json(prompt, temperature=0.0).get("answers", {}) or {}
+        return {i: str(got.get(f"k{i}", "")).strip().upper() for i in range(len(group))}
+
+    todo = [c for c in cands if "probe_out" not in c]
+    for i, guess in ask(f"HEADLINES:\n{heads}", todo).items():
+        todo[i]["probe_out"] = guess == todo[i]["answer"]
+    for topic in TOPICS:
+        group = [c for c in todo if c["topic"] == topic]
+        full = "\n\n".join(f"## {a['title']}\n{a['body'][:PLAYER_BODY_CHARS]}"
+                            for a in articles if a["topic"] == topic)
+        for i, guess in ask(f"FULL ARTICLES:\n{full}\n\nHEADLINES:\n{heads}", group).items():
+            group[i]["probe_in"] = guess == group[i]["answer"]
+    return cands
+
+
+def grid_options(cands, seed, want=40, budget=45.0):
+    """Many different valid grids from the same candidates."""
+    t0, seen, out = time.time(), set(), []
+    for k in range(want * 3):
+        if len(out) >= want or time.time() - t0 > budget:
+            break
+        built = G.build(cands, need=None, seed=seed * 1000 + k, tries=300, time_limit=4.0)
+        if built is None:
+            continue
+        g, placed, _ = built
+        key = frozenset(p["answer"] for p in placed)
+        if key not in seen:
+            seen.add(key)
+            out.append((g, placed))
+    return out
+
+
+def steer(model, cands, options, seed, rounds=4, keep=5):
+    """Search for the grid most likely to put every persona on 5-6.
+
+    Grids are built greedily in priority order, so the search steers by priority: after each
+    batch, words that appear in the best grids get a higher priority in the next batch
+    (a small cross-entropy search). Returns the best grid found and how many were compared."""
+    def scored(opts):
+        return sorted(((learner.score(learner.predict(model, pl)), k) for k, (_, pl) in enumerate(opts)),
+                      reverse=True)
+    pool = list(options)
+    weight = {c["answer"]: 1.0 for c in cands}
+    for r in range(rounds):
+        ranked = scored(pool)
+        top = [pool[k][1] for _, k in ranked[:keep]]
+        for c in cands:
+            share = sum(any(p["answer"] == c["answer"] for p in pl) for pl in top) / len(top)
+            weight[c["answer"]] = 0.5 * weight[c["answer"]] + 0.5 * 2.0 * share
+            c["priority"] = weight[c["answer"]]
+        pool += grid_options(cands, seed * 7 + r + 1, want=20, budget=12.0)
+    best = scored(pool)[0][1]
     for c in cands:
-        available[c["type"]] = available.get(c["type"], 0) + 1
-    need, predicted = (None, {})
-    if state["has_data"]:
-        need, predicted = learner.choose_mix(state["model"], available)
-    built = G.build(cands, need=need, seed=seed)
+        c["priority"] = 1.0
+    return pool[best], len(pool)
+
+
+def make_puzzle(llm, state, articles, date, puzzle_id, seed=0):
+    cands = probe(llm, candidates(llm, articles, state["guidelines"]), articles)
+    options = grid_options(cands, seed)
     for attempt in range(1, 3):          # a day's words may not interlock: get shorter ones, retry
-        if built is not None:
+        if options:
             break
         lens = sorted(len(c["answer"]) for c in cands)
         print(f"  {date}: {len(cands)} words (lengths {lens}) did not fit; asking for shorter ones")
         cands += candidates(llm, articles, state["guidelines"], per_topic=15,
                             exclude={c["answer"] for c in cands}, short=True)
-        available = {}
-        for c in cands:
-            available[c["type"]] = available.get(c["type"], 0) + 1
-        if state["has_data"]:
-            need, predicted = learner.choose_mix(state["model"], available)
-        built = G.build(cands, need=need, seed=seed + 1000 * attempt, time_limit=60.0)
-    if built is None:
+        cands = probe(llm, cands, articles)
+        options = grid_options(cands, seed + attempt, budget=60.0)
+    if not options:
         raise RuntimeError(f"Could not fit {N_WORDS} words into the grid for {date} "
                            f"({len(cands)} candidate words)")
-    g, placed, mismatch = built
+    compared = len(options)
+    if state["has_data"]:                # choose the grid most likely to put everyone on 5-6
+        (g, placed), compared = steer(state["model"], cands, options, seed)
+        pred = learner.predict(state["model"], placed)
+    else:                                # round 1 baseline: the first grid that fits
+        g, placed = options[0]
+        pred = {}
     placed = G.number(placed)
     words = [{
         "id": p["id"], "direction": "across" if p["d"] == "A" else "down",
@@ -114,11 +194,17 @@ def make_puzzle(llm, state, articles, date, puzzle_id, seed=0):
         "topic": p["topic"],
         "source": {"title": p["article"]["title"], "url": p["article"]["url"],
                    "published_date": p["article"]["published_date"]},
-        "type": p["type"],
+        "type": p["type"], "probe_in": bool(p.get("probe_in")), "probe_out": bool(p.get("probe_out")),
     } for p in placed]
-    plan = {"mix_wanted": need, "mix_mismatch": mismatch,
-            "predicted_solves": {k: round(v, 1) for k, v in predicted.items()},
-            "candidates": len(cands), "available": available}
+    mix = {}
+    for w in words:
+        mix[w["type"]] = mix.get(w["type"], 0) + 1
+    test_solved = {pp: sum(learner.cell_for(pp, w).endswith("yes") for w in words) for pp in PERSONAS}
+    plan = {"grids_compared": compared if state["has_data"] else 1,
+            "mix": mix, "test_solved": test_solved,
+            "predicted_solves": {k: round(v["mean"], 1) for k, v in pred.items()},
+            "chance_on_target": {k: round(v["p_target"], 2) for k, v in pred.items()},
+            "candidates": len(cands)}
     return {"puzzle_id": puzzle_id, "news_date": date, "grid": G.to_rows(g), "words": words}, plan
 
 

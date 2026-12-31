@@ -75,6 +75,12 @@ class FakeLLM:
                 return {"word": wid, "guess": rev[::-1]}
         return {"word": clues[0][0] if clues else "", "guess": ""}
 
+    def probe(self, prompt):
+        read = prompt.split("CLUES:")[0].upper()
+        clues = re.findall(r"^(k\d+): Code word ([A-Z]+)", prompt, re.M)
+        return {"answers": {k: (rev[::-1] if re.search(rf"\b{rev[::-1]}\b", read) else "")
+                            for k, rev in clues}}
+
     def reflect(self, prompt):
         return {"diagnosis": "Body words outside a persona's topic were rarely solved.",
                 "guidelines": ["Every clue must state a fact from the article.",
