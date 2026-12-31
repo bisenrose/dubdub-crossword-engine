@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-5",
+ "news_date": "2026-12-19",
+ "grid": [
+  "#ARTEX###",
+  "#R####A##",
+  "STRICTLY#",
+  "#E####L##",
+  "#T##G#E#E",
+  "BAFTA#N#M",
+  "####K###E",
+  "####P###R",
+  "##WOODLEY"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "answer": "ARTEX",
+   "clue": "Autonomous AI hacking tool that carries out tasks without human intervention and leaves cybersecurity firms maxed out.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
+    "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "answer": "ARTETA",
+   "clue": "This Arsenal milestone manager marks his seventh anniversary in charge with a morning writing ritual near his chiminea.",
+   "topic": "sports",
+   "source": {
+    "title": "\u2018I am very grateful\u2019: no seven-year itch for Arsenal\u2019s milestone man Mikel Arteta",
+    "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "answer": "ALLEN",
+   "clue": "This scientist examined tree rings in the Tasmanian wilderness to help reconstruct two millennia of summer temperatures.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+    "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "STRICTLY",
+   "clue": "This reality dance competition celebrated its dramatic final and looked ahead to its Christmas Special in the article's opening headline.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Strictly Come Dancing: winners crowned in high-scoring final \u2013 as it happened",
+    "url": "https://www.theguardian.com/tv-and-radio/live/2026/dec/19/strictly-come-dancing-the-final-live",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "answer": "GAKPO",
+   "clue": "This Netherlands international struck twice at Anfield to seal a victory for Andoni Iraola\u2019s side against Spurs.",
+   "topic": "sports",
+   "source": {
+    "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+    "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "EMERY",
+   "clue": "The current Arsenal manager took over the reins at the club back in December 2019 following this previous Spanish boss.",
+   "topic": "sports",
+   "source": {
+    "title": "\u2018I am very grateful\u2019: no seven-year itch for Arsenal\u2019s milestone man Mikel Arteta",
+    "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "BAFTA",
+   "clue": "A prestigious British film and television award won by the sitcom 'Black Ops', which also featured Hammed Animashaun.",
+   "topic": "entertainment",
+   "source": {
+    "title": "\u2018Oi, wizard!\u2019 Nigerian Wicked made SNL UK\u2019s Hammed Animashaun a superstar \u2013 and now he\u2019s a troll",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "WOODLEY",
+   "clue": "One half of an Australian comedy duo who joked about transitioning from space and whale shows to running a farm.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Lano and Woodley: \u2018Jason Sudeikis thought that I was a complete idiot\u2019",
+    "url": "https://www.theguardian.com/stage/2026/dec/20/lano-and-woodley-jason-sudeikis-thought-that-i-was-a-complete-idiot",
+    "published_date": "2026-12-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "4D",
+     "guess": "GAKPO"
+    },
+    {
+     "word": "3A",
+     "guess": "STRICTLY"
+    },
+    {
+     "word": "5D",
+     "guess": "EMERY"
+    },
+    {
+     "word": "6A",
+     "guess": "BAFTA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "WOODLEY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "STRICTLY"
+    },
+    {
+     "word": "6A",
+     "guess": "BAFTA"
+    },
+    {
+     "word": "1D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "4D",
+     "guess": "GAKPO"
+    },
+    {
+     "word": "7A",
+     "guess": "WOODLEY"
+    },
+    {
+     "word": "5D",
+     "guess": "EMERY"
+    },
+    {
+     "word": "1A",
+     "guess": "AGENT"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "ARTEX"
+    },
+    {
+     "word": "2D",
+     "guess": "ALLEN"
+    },
+    {
+     "word": "4D",
+     "guess": "GAKPO"
+    },
+    {
+     "word": "3A",
+     "guess": "STRICTLY"
+    },
+    {
+     "word": "1D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5D",
+     "guess": "EMERY"
+    },
+    {
+     "word": "6A",
+     "guess": "BAFTA"
+    },
+    {
+     "word": "7A",
+     "guess": "WOODLEY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

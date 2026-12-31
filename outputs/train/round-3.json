@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-3",
+ "news_date": "2026-12-17",
+ "grid": [
+  "#####G###",
+  "####TRIBE",
+  "B#M##A###",
+  "U#E##M#A#",
+  "R#D##MOSS",
+  "N#S##Y#G#",
+  "HEARTS#A#",
+  "A#F####R#",
+  "M#EPSTEIN"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "GRAMMYS",
+   "clue": "Event where Billie Eilish accepted her award for song of the year and spoke out about stolen land.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+    "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "answer": "TRIBE",
+   "clue": "England debutant who enjoyed an unflustered 56 against South Africa in Johannesburg.",
+   "topic": "sports",
+   "source": {
+    "title": "Asa Tribe \u2018enjoying every minute\u2019 of remarkable England debut in South Africa",
+    "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "answer": "BURNHAM",
+   "clue": "Political figure who outlined a 10-year plan offering higher welfare benefits for people who have paid into the system.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Higher benefits for people who have paid into system under Burnham\u2019s plan",
+    "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "MEDSAFE",
+   "clue": "New Zealand medical regulatory body that issued warnings about untested black-market peptides.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "\u2018If anything happens, it\u2019s my own fault\u2019: inside New Zealand\u2019s blackmarket boom in injectable peptides",
+    "url": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "ASGARI",
+   "clue": "Author of the debut story collection featuring characters seeking intimacy while protecting the narratives that keep them remote.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Afraid of the Dark by Hossein Asgari review \u2013 searching for intimacy in a world of disconnection",
+    "url": "https://www.theguardian.com/books/2026/dec/18/afraid-of-the-dark-by-hossein-asgari-review",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 6,
+   "answer": "MOSS",
+   "clue": "Author of the seasonal novella titled The Winter Guest about reckless confessions on Christmas Eve.",
+   "topic": "entertainment",
+   "source": {
+    "title": "The Winter Guest by Sarah Moss audiobook review \u2013 a festive tale of reckless confessions",
+    "url": "https://www.theguardian.com/books/2026/dec/17/the-winter-guest-by-sarah-moss-audiobook-review-a-festive-tale-of-reckless-confessions",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "HEARTS",
+   "clue": "Scottish club that advanced to the knockout stage of a European competition following a victory over Pafos.",
+   "topic": "sports",
+   "source": {
+    "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale \u2013 as it happened",
+    "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "EPSTEIN",
+   "clue": "Individual linked to a controversial vetoed bill regarding records on sex trafficking of minors.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+    "published_date": "2026-12-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "TRIBE"
+    },
+    {
+     "word": "7A",
+     "guess": "HEARTS"
+    },
+    {
+     "word": "3D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "6A",
+     "guess": "MOSS"
+    },
+    {
+     "word": "8A",
+     "guess": "EPSTEIN"
+    },
+    {
+     "word": "5D",
+     "guess": "ASGARI"
+    },
+    {
+     "word": "4D",
+     "guess": "MEDSAFE"
+    },
+    {
+     "word": "1D",
+     "guess": "GRAMMYS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "GRAMMYS"
+    },
+    {
+     "word": "6A",
+     "guess": "MOSS"
+    },
+    {
+     "word": "5D",
+     "guess": "ASGARI"
+    },
+    {
+     "word": "2A",
+     "guess": "DUCKETT"
+    },
+    {
+     "word": "3D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "8A",
+     "guess": "EPSTEIN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "4D",
+     "guess": "MEDSAFE"
+    },
+    {
+     "word": "8A",
+     "guess": "EPSTEIN"
+    },
+    {
+     "word": "2A",
+     "guess": "DUCKETT"
+    },
+    {
+     "word": "6A",
+     "guess": "MOSS"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "HEARTS"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}
