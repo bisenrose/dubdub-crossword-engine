@@ -47,7 +47,18 @@ def test_learner_counts_only_attempted_words():
              {"id": "2D", "answer": "VOTE", "type": "body:current_affairs"}]
     plays = [{"persona": "sports_fan", "attempts": [{"word": "1A", "guess": "GOAL"}]}]
     learner.update(m, words, plays)
-    assert m["in|body"] == {"a": 2.0, "b": 1.0} and m["out|body"] == {"a": 1.0, "b": 1.0}
+    assert m["pooled"]["in|body"] == {"a": 2.0, "b": 1.0} and m["pooled"]["out|body"] == {"a": 1.0, "b": 1.0}
+    assert m["persona"]["sports_fan"]["in|body"]["a"] == 1.0
+    assert m["persona"]["current_affairs_fan"]["in|body"]["a"] == 0.0
+
+
+def test_bias_learns_from_overshoot():
+    m = learner.new_model()
+    words = [{"id": "1A", "answer": "GOAL", "type": "headline:sports"}]
+    for _ in range(4):        # predicted 5.5, actually 7 every time
+        learner.update(m, words, [{"persona": "current_affairs_fan", "attempts": [],
+                                   "words_solved": 7}], {"current_affairs_fan": 5.5 + m["bias"]["current_affairs_fan"]})
+    assert 1.0 < m["bias"]["current_affairs_fan"] <= 1.5
 
 
 def test_full_fake_round_writes_valid_files(tmp_path):
