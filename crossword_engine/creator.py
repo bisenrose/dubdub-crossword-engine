@@ -33,9 +33,12 @@ def _gives_away(answer, clue):
     return answer.lower() in re.sub(r"[^a-z]", "", clue.lower())
 
 
-def candidates(llm, articles, guidelines, per_topic=12):
-    """Ask the LLM for answer/clue pairs, then keep only ones the news really supports."""
-    out, seen = [], set()
+def candidates(llm, articles, guidelines, per_topic=12, exclude=(), short=False):
+    """Ask the LLM for answer/clue pairs, then keep only ones the news really supports.
+
+    short=True asks for 4-7 letter words: used when a day's words won't fit the grid.
+    """
+    out, seen = [], set(exclude)
     headlines = " ".join(a["title"] for a in articles)   # every persona reads every headline
     rules = "\n".join(f"- {g}" for g in guidelines)
     for topic in TOPICS:
@@ -48,6 +51,7 @@ You write clues for a daily news crossword. Below are today's {topic.replace('_'
 Propose {per_topic} crossword entries. Each answer must be ONE word that appears verbatim in its
 article (a name, place, team, title or key term), {MIN_LEN}-{MAX_LEN} letters, letters only.
 Include a mix: some answers taken from headlines and some found only in the article text.
+{"Prefer SHORT answers of 4-7 letters with common letters (E, A, R, S, T, N, O, I): they fit the grid." if short else ""}{" Do not repeat these answers: " + ", ".join(sorted(exclude)) + "." if exclude else ""}
 
 Clue-writing guidelines (follow them):
 {rules}
@@ -82,8 +86,22 @@ def make_puzzle(llm, state, articles, date, puzzle_id, seed=0):
     if state["has_data"]:
         need, predicted = learner.choose_mix(state["model"], available)
     built = G.build(cands, need=need, seed=seed)
+    for attempt in range(1, 3):          # a day's words may not interlock: get shorter ones, retry
+        if built is not None:
+            break
+        lens = sorted(len(c["answer"]) for c in cands)
+        print(f"  {date}: {len(cands)} words (lengths {lens}) did not fit; asking for shorter ones")
+        cands += candidates(llm, articles, state["guidelines"], per_topic=15,
+                            exclude={c["answer"] for c in cands}, short=True)
+        available = {}
+        for c in cands:
+            available[c["type"]] = available.get(c["type"], 0) + 1
+        if state["has_data"]:
+            need, predicted = learner.choose_mix(state["model"], available)
+        built = G.build(cands, need=need, seed=seed + 1000 * attempt, time_limit=60.0)
     if built is None:
-        raise RuntimeError(f"Could not fit {N_WORDS} words into the grid for {date}")
+        raise RuntimeError(f"Could not fit {N_WORDS} words into the grid for {date} "
+                           f"({len(cands)} candidate words)")
     g, placed, mismatch = built
     placed = G.number(placed)
     words = [{
