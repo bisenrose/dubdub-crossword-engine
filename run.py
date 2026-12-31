@@ -38,10 +38,6 @@ def summary(plays):
             "distance_from_target": round(sum(band_distance(v) for v in solved.values()), 2)}
 
 
-def pooled(r):
-    return {k: v for k, v in r.items() if "|" in k}
-
-
 def write_log(entries, path_md, title):
     lines = [f"# {title}", "",
              f"Target: each persona solves {TARGET[0]}-{TARGET[1]} of 8. "
@@ -53,16 +49,19 @@ def write_log(entries, path_md, title):
         lines.append(f"| {e['label']} | {e['date']} | {s['sports_fan']} | {s['entertainment_fan']} | "
                      f"{s['current_affairs_fan']} | {e['result']['in_target']}/3 | {e['result']['distance_from_target']} |")
     for e in entries:
+        pl = e["plan"]
         lines += ["", f"## {e['label']} ({e['date']})", "",
-                  f"- Mix used: {e['plan']['mix_wanted'] or 'none (no learned state yet: free choice)'}"
-                  + (f" (missed by {e['plan']['mix_mismatch']} words)" if e['plan']['mix_mismatch'] else ""),
-                  f"- Predicted solves: {e['plan']['predicted_solves'] or '-'}",
+                  f"- Puzzle chosen: " + (f"best of {pl['grids_compared']} valid grids" if pl["predicted_solves"]
+                                          else "first grid that fits (no learned state yet: baseline)"),
+                  f"- Word mix: {pl['mix']}",
+                  f"- Words the creator's own test-solve got, from each persona's view: {pl['test_solved']}",
+                  f"- Predicted solves: {pl['predicted_solves'] or '-'}; chance of 5-6: {pl['chance_on_target'] or '-'}",
                   f"- Actual solves: {e['result']['solved']}; gave up: {e['result']['gave_up']}"]
         ch = e.get("changes")
         if ch:
             lines += [f"- What the creator changed after this round: {ch['change_summary']}",
                       f"  - Diagnosis: {ch['diagnosis']}",
-                      f"  - Pooled solve rates: {pooled(ch['rates_before'])} -> {pooled(ch['solve_rates'])}",
+                      f"  - Learned solve rates (view|test-solve got it): {ch['rates_before']['pooled']} -> {ch['solve_rates']['pooled']}",
                       f"  - Per-persona correction (actual minus simulated): {ch['solve_rates']['bias']}",
                       f"  - Guidelines added: {ch['guidelines_added'] or 'none'}",
                       f"  - Guidelines dropped: {ch['guidelines_dropped'] or 'none'}"]
