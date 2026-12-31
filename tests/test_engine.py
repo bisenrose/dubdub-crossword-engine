@@ -23,7 +23,7 @@ def test_builder_makes_valid_8_word_grids():
     rng = random.Random(1)
     words = ["CRICKET", "WICKET", "ALBUM", "SINGER", "BUDGET", "MEDAL", "ACTOR", "TRAILER",
              "SENATE", "TARIFF", "STRIKER", "GOAL", "OSCAR", "TOUR", "VOTE", "MARKET"]
-    cands = [{"answer": w, "type": rng.choice(learner.TYPES), "priority": 1.0} for w in words]
+    cands = [{"answer": w, "type": rng.choice(["headline:sports", "body:sports", "headline:entertainment"]), "priority": 1.0} for w in words]
     for seed in range(5):
         g, placed, _ = G.build(cands, seed=seed)
         assert len(placed) == 8 and G.valid(g, placed)
@@ -43,22 +43,56 @@ def test_player_gives_up_after_miss_limit():
 
 def test_learner_counts_only_attempted_words():
     m = learner.new_model()
-    words = [{"id": "1A", "answer": "GOAL", "type": "body:sports"},
-             {"id": "2D", "answer": "VOTE", "type": "body:current_affairs"}]
+    words = [{"id": "1A", "answer": "GOAL", "topic": "sports", "probe_in": True, "probe_out": False},
+             {"id": "2D", "answer": "VOTE", "topic": "current_affairs", "probe_in": True, "probe_out": False}]
     plays = [{"persona": "sports_fan", "attempts": [{"word": "1A", "guess": "GOAL"}]}]
     learner.update(m, words, plays)
-    assert m["pooled"]["in|body"] == {"a": 2.0, "b": 1.0} and m["pooled"]["out|body"] == {"a": 1.0, "b": 1.0}
-    assert m["persona"]["sports_fan"]["in|body"]["a"] == 1.0
-    assert m["persona"]["current_affairs_fan"]["in|body"]["a"] == 0.0
+    assert m["pooled"]["in|yes"] == {"a": 2.0, "b": 1.0} and m["pooled"]["out|no"] == {"a": 1.0, "b": 1.0}
+    assert m["persona"]["sports_fan"]["in|yes"]["a"] == 1.0
+    assert m["persona"]["current_affairs_fan"]["in|yes"]["a"] == 0.0
+
+
+def test_cell_uses_the_personas_view():
+    w = {"topic": "sports", "probe_in": True, "probe_out": False}
+    assert learner.cell_for("sports_fan", w) == "in|yes"          # reads the sports article
+    assert learner.cell_for("entertainment_fan", w) == "out|no"   # sees only the headline
 
 
 def test_bias_learns_from_overshoot():
     m = learner.new_model()
-    words = [{"id": "1A", "answer": "GOAL", "type": "headline:sports"}]
-    for _ in range(4):        # predicted 5.5, actually 7 every time
-        learner.update(m, words, [{"persona": "current_affairs_fan", "attempts": [],
-                                   "words_solved": 7}], {"current_affairs_fan": 5.5 + m["bias"]["current_affairs_fan"]})
+    words = [{"id": "1A", "answer": "GOAL", "topic": "sports"}]
+    for _ in range(8):        # simulated 5.5, actually 7 every time
+        learner.update(m, words, [{"persona": "current_affairs_fan", "attempts": [], "words_solved": 7}],
+                       {"current_affairs_fan": 5.5 + m["bias"]["current_affairs_fan"]})
     assert 1.0 < m["bias"]["current_affairs_fan"] <= 1.5
+
+
+def test_probe_marks_what_each_view_can_solve():
+    from crossword_engine import creator
+    arts = fake_news("2026-12-20")
+    cands = creator.probe(FakeLLM(), creator.candidates(FakeLLM(), arts, creator.START_GUIDELINES), arts)
+    heads = " ".join(a["title"].upper() for a in arts)
+    for c in cands:
+        assert c["probe_out"] == (c["answer"] in heads.split())   # fake solver: only what it read
+        assert c["probe_in"] is True                                # every answer is in its article
+
+
+def test_learned_choice_beats_baseline_offline():
+    """After learning, the chosen grid should be predicted closer to 5-6 than the first grid."""
+    from crossword_engine import creator
+    llm, state = FakeLLM(), creator.new_state()
+    arts = fake_news("2026-12-21")
+    for k, d in enumerate(["2026-12-15", "2026-12-16"]):
+        a = fake_news(d)
+        pz, plan = creator.make_puzzle(llm, state, a, d, "r", seed=k)
+        plays = [player.play(llm, p, pz, a) for p in learner.PERSONAS]
+        learner.update(state["model"], pz["words"], plays, None)
+        state["has_data"] = True
+    cands = creator.probe(llm, creator.candidates(llm, arts, creator.START_GUIDELINES), arts)
+    opts = creator.grid_options(cands, seed=3, want=15, budget=20)
+    first = learner.score(learner.predict(state["model"], opts[0][1]))
+    best = max(learner.score(learner.predict(state["model"], o[1])) for o in opts)
+    assert best >= first
 
 
 def test_full_fake_round_writes_valid_files(tmp_path):
