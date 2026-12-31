@@ -2,94 +2,66 @@
  "puzzle_id": "round-1",
  "news_date": "2026-12-15",
  "grid": [
-  "##G#H####",
-  "#ZARAGOZA",
-  "F#M#Z####",
-  "A#B#L####",
-  "L#I#E#T#A",
-  "C#T#W#R#S",
-  "O##LOWELL",
-  "N###O#E#E",
-  "SHARD#S#F"
+  "MAHMOOD##",
+  "E#######P",
+  "Y#######E",
+  "E#A#PALIN",
+  "R#C###O#T",
+  "SPARROW#A",
+  "##S###E#G",
+  "######L#O",
+  "#HOCHUL#N"
  ],
  "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "MAHMOOD",
+   "clue": "The home secretary who commissioned an independent review to examine whether there were any missed opportunities to intervene.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Mother of Henry Nowak\u2019s killer faces deportation from UK",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
+    "published_date": "2026-12-15"
+   }
+  },
   {
    "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 3,
-   "answer": "GAMBIT",
-   "clue": "Channing Tatum plays this mutant character, rolling out a ridiculous Cajun accent.",
+   "col": 1,
+   "answer": "MEYERS",
+   "clue": "This late-night host opened Monday's show with a jab at Donald Trump for receiving an honorary FBI special agent award.",
    "topic": "entertainment",
    "source": {
-    "title": "Avengers: Doomsday review \u2013 collapse of the multiverse as Marvel hits the skids",
-    "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+    "title": "Seth Meyers on the Mar-a-Lago G20: \u2018Perfect encapsulation of everything that\u2019s wrong with Trumpism\u2019",
+    "url": "https://www.theguardian.com/culture/2026/dec/15/seth-meyers-trump-g20-mar-a-lago",
     "published_date": "2026-12-15"
    }
   },
   {
    "id": "2D",
    "direction": "down",
-   "row": 1,
-   "col": 5,
-   "answer": "HAZLEWOOD",
-   "clue": "This fast bowler was ruled out of the Adelaide Test due to lower back soreness.",
-   "topic": "sports",
-   "source": {
-    "title": "Hazlewood joins Cummins on sidelines for Adelaide Test with Steve Smith to assume Australia captaincy",
-    "url": "https://www.theguardian.com/sport/2026/dec/16/pat-cummins-miss-adelaide-test-steve-smith-australia-captain",
-    "published_date": "2026-12-15"
-   }
-  },
-  {
-   "id": "3A",
-   "direction": "across",
    "row": 2,
-   "col": 2,
-   "answer": "ZARAGOZA",
-   "clue": "This third-division Spanish club had its fans attack an opposing team's bus with bottles.",
-   "topic": "sports",
-   "source": {
-    "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
-    "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
-    "published_date": "2026-12-15"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 3,
-   "col": 1,
-   "answer": "FALCONS",
-   "clue": "This franchise suffered a 27-13 defeat on Sunday against the Cleveland Browns.",
-   "topic": "sports",
-   "source": {
-    "title": "Deion Sanders says critics tried to paint son Shedeur as a \u2018dumb Negro\u2019 before NFL draft",
-    "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
-    "published_date": "2026-12-15"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 5,
-   "col": 7,
-   "answer": "TREES",
-   "clue": "Rebecca Solnit noted that making something about these living things felt right as a refuge for the moment.",
-   "topic": "entertainment",
-   "source": {
-    "title": "Trees: In Six Parts review \u2013 Caroline Shaw\u2019s striking soundtrack surges, circles and entwines Sam Green\u2019s documentary",
-    "url": "https://www.theguardian.com/music/2026/dec/15/trees-in-six-parts-review-caroline-shaw-barbican-sam-green",
-    "published_date": "2026-12-15"
-   }
-  },
-  {
-   "id": "6D",
-   "direction": "down",
-   "row": 5,
    "col": 9,
-   "answer": "ASLEF",
-   "clue": "Unlike another union that raised objections, the majority of drivers represented by this group welcomed the proposed four-day work week.",
+   "answer": "PENTAGON",
+   "clue": "According to the inspector general of this military headquarters, warfare costs reached nearly $47bn by the end of September.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "House fails to pass $1.14tn defense bill after group of Republicans refuses to sign on",
+    "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+    "published_date": "2026-12-15"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "ACAS",
+   "clue": "London Underground management held talks with this organization before the strike was suspended.",
    "topic": "current_affairs",
    "source": {
     "title": "London tube drivers\u2019 strike called off after last-minute talks",
@@ -98,12 +70,26 @@
    }
   },
   {
-   "id": "7A",
+   "id": "4A",
    "direction": "across",
-   "row": 7,
-   "col": 4,
+   "row": 4,
+   "col": 5,
+   "answer": "PALIN",
+   "clue": "This person addressed ongoing rifts between fellow cast members on Radio 4 last weekend.",
+   "topic": "entertainment",
+   "source": {
+    "title": "A \u2018miserable\u2019 shoot and \u2018pathetic\u2019 ending \u2013 yet John Cleese raises a goblet to Monty Python and the Holy Grail",
+    "url": "https://www.theguardian.com/stage/2026/dec/15/john-cleese-monty-python-and-the-holy-grail",
+    "published_date": "2026-12-15"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
    "answer": "LOWELL",
-   "clue": "Olivia Kim Quinn worked as a paraeducator at this school located in California.",
+   "clue": "Olivia Kim Quinn worked as a paraeducator at this high school in California.",
    "topic": "current_affairs",
    "source": {
     "title": "San Francisco police release video of educator shot dead by off-duty CBP officer",
@@ -112,16 +98,30 @@
    }
   },
   {
-   "id": "8A",
+   "id": "6A",
    "direction": "across",
-   "row": 9,
+   "row": 6,
    "col": 1,
-   "answer": "SHARD",
-   "clue": "In 2022, Adam Lockwood scaled this particular landmark under cover of darkness.",
+   "answer": "SPARROW",
+   "clue": "The actor played a roguish captain across five blockbuster pirate films.",
    "topic": "entertainment",
    "source": {
-    "title": "Skyclimber: Scaling the Eiffel Tower review \u2013 you will be clutching your sofa for dear life",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/skyclimber-adam-lockwood-scaling-the-eiffel-tower-review",
+    "title": "Johnny Depp to take part in Netflix docuseries: \u2018Nothing was off limits\u2019",
+    "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+    "published_date": "2026-12-15"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "HOCHUL",
+   "clue": "The New York governor who pledged millions towards additional subway fare gates.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
+    "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
     "published_date": "2026-12-15"
    }
   }
@@ -131,114 +131,114 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "HAZLEWOOD"
-    },
-    {
-     "word": "3A",
-     "guess": "ZARAGOZA"
-    },
-    {
-     "word": "4D",
-     "guess": "FALCONS"
-    },
-    {
-     "word": "8A",
-     "guess": "SHARD"
+     "word": "3D",
+     "guess": "ASLE"
     },
     {
      "word": "7A",
-     "guess": ""
-    },
-    {
-     "word": "1D",
-     "guess": "GAMBIT"
+     "guess": "HOCHUL"
     },
     {
      "word": "5D",
-     "guess": ""
+     "guess": "OAKLAND"
     },
     {
-     "word": "6D",
-     "guess": ""
+     "word": "1D",
+     "guess": "MEYERS"
+    },
+    {
+     "word": "6A",
+     "guess": "DEPP"
+    },
+    {
+     "word": "4A",
+     "guess": "CLEESE"
+    },
+    {
+     "word": "2D",
+     "guess": "PENTAGON"
+    },
+    {
+     "word": "1A",
+     "guess": "MANNING"
     }
    ],
    "gave_up": false,
-   "words_solved": 5
+   "words_solved": 3
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "8A",
-     "guess": "SHARD"
-    },
-    {
-     "word": "2D",
-     "guess": "HAZLEWOOD"
-    },
-    {
-     "word": "5D",
-     "guess": "TREES"
-    },
-    {
-     "word": "3A",
-     "guess": "ZARAGOZA"
-    },
-    {
      "word": "1D",
-     "guess": "GAMBIT"
+     "guess": "MEYERS"
     },
     {
-     "word": "4D",
-     "guess": ""
+     "word": "4A",
+     "guess": "PALIN"
     },
     {
-     "word": "6D",
-     "guess": ""
+     "word": "6A",
+     "guess": "DEPP"
+    },
+    {
+     "word": "3D",
+     "guess": "ASLE"
     },
     {
      "word": "7A",
+     "guess": "HOCHUL"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 5
+   "words_solved": 3
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "HAZLEWOOD"
-    },
-    {
-     "word": "3A",
-     "guess": "ZARAGOZA"
-    },
-    {
-     "word": "6D",
-     "guess": "ASLEF"
-    },
-    {
-     "word": "7A",
-     "guess": "LOWELL"
-    },
-    {
-     "word": "8A",
-     "guess": "EIFFEL"
+     "word": "3D",
+     "guess": "ACAS"
     },
     {
      "word": "5D",
-     "guess": "TREES"
+     "guess": "LOWELL"
+    },
+    {
+     "word": "7A",
+     "guess": "HOCHUL"
     },
     {
      "word": "1D",
-     "guess": "GAMBIT"
+     "guess": "MEYERS"
     },
     {
-     "word": "4D",
-     "guess": "BRONCOS"
+     "word": "6A",
+     "guess": "SPARROW"
+    },
+    {
+     "word": "2D",
+     "guess": "PENTAGON"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "COOPER"
     }
    ],
    "gave_up": false,

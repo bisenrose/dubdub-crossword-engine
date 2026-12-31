@@ -2,38 +2,24 @@
  "puzzle_id": "round-2",
  "news_date": "2026-12-16",
  "grid": [
-  "##MISSION",
-  "F###U#N##",
-  "L#A#Z#F##",
-  "E#R#U#A#V",
-  "MYSHKIN#I",
-  "I#E#I#T#E",
-  "N#N###I#N",
-  "G#A###N#N",
-  "##L##DOHA"
+  "M#TIMBER#",
+  "E####O##Q",
+  "S####W##U",
+  "SPAGHETTI",
+  "I##A#S##N",
+  "A##T####N",
+  "H#MIAMI##",
+  "###S#####",
+  "BRUSSELS#"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
-   "row": 1,
-   "col": 3,
-   "answer": "MISSION",
-   "clue": "A local news outlet in San Francisco published a statement from the family on a Tuesday.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Family of Olivia Kim Quinn says she had \u2018psychological\u2019 issues and agent who killed her should have \u2018de-escalated\u2019",
-    "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
-    "published_date": "2026-12-16"
-   }
-  },
-  {
-   "id": "2D",
+   "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 5,
-   "answer": "SUZUKI",
-   "clue": "The founder-director of a celebrated period ensemble helped shape decades of pioneering musical history before his son took over.",
+   "col": 1,
+   "answer": "MESSIAH",
+   "clue": "Japan\u2019s original period ensemble finally brought Handel\u2019s famous choral work of this name to London.",
    "topic": "entertainment",
    "source": {
     "title": "Bach Collegium Japan\u2019s exhilarating, dancing Messiah is small but perfectly formed",
@@ -42,16 +28,30 @@
    }
   },
   {
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "TIMBER",
+   "clue": "This Crystal Palace player scored a crucial piledriver just before half-time.",
+   "topic": "sports",
+   "source": {
+    "title": "Crystal Palace\u2019s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+    "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+    "published_date": "2026-12-16"
+   }
+  },
+  {
    "id": "3D",
    "direction": "down",
    "row": 1,
-   "col": 7,
-   "answer": "INFANTINO",
-   "clue": "This person handed over a gold-finished trophy on a stage in Qatar.",
-   "topic": "sports",
+   "col": 6,
+   "answer": "BOWES",
+   "clue": "Elizabeth Conran served as curator of this specific museum in Barnard Castle from 1979 to 2001.",
+   "topic": "entertainment",
    "source": {
-    "title": "Intercontinental Cup masks real game played by football\u2019s powerbrokers in Doha",
-    "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
+    "title": "Elizabeth Conran obituary",
+    "url": "https://www.theguardian.com/culture/2026/dec/16/elizabeth-conran-obituary",
     "published_date": "2026-12-16"
    }
   },
@@ -59,51 +59,23 @@
    "id": "4D",
    "direction": "down",
    "row": 2,
-   "col": 1,
-   "answer": "FLEMING",
-   "clue": "This individual is preparing for his red-ball coaching bow with England.",
-   "topic": "sports",
-   "source": {
-    "title": "Peak South Africa pose daunting test for Fleming\u2019s red-ball coaching bow with England",
-    "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
-    "published_date": "2026-12-16"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 3,
-   "col": 3,
-   "answer": "ARSENAL",
-   "clue": "This English club secured a spot in the playoffs alongside Manchester City.",
-   "topic": "sports",
-   "source": {
-    "title": "Chelsea seal top-four spot, City and Arsenal in playoffs, Bayern stun Bar\u00e7a: WCL league phase finale \u2013 as it happened",
-    "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-    "published_date": "2026-12-16"
-   }
-  },
-  {
-   "id": "6D",
-   "direction": "down",
-   "row": 4,
    "col": 9,
-   "answer": "VIENNA",
-   "clue": "Manchester City faced this Austrian side in their final league phase match.",
-   "topic": "sports",
+   "answer": "QUINN",
+   "clue": "This San Francisco educator's family released a statement regarding the tragic shooting incident involving an off-duty agent.",
+   "topic": "current_affairs",
    "source": {
-    "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
-    "url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+    "title": "Family of Olivia Kim Quinn says she had \u2018psychological\u2019 issues and agent who killed her should have \u2018de-escalated\u2019",
+    "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
     "published_date": "2026-12-16"
    }
   },
   {
-   "id": "7A",
+   "id": "5A",
    "direction": "across",
-   "row": 5,
+   "row": 4,
    "col": 1,
-   "answer": "MYSHKIN",
-   "clue": "A reader from Southampton questions how social class is computed while discussing accessibility to cultural institutions.",
+   "answer": "SPAGHETTI",
+   "clue": "A contributor humorously lists hoops of this pasta alongside toast as what they ate for dinner last Friday.",
    "topic": "entertainment",
    "source": {
     "title": "Free museum entry is a public good for all",
@@ -112,16 +84,44 @@
    }
   },
   {
+   "id": "6D",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "answer": "GATISS",
+   "clue": "This author and creator is mentioned as having an unmade Doctor Who episode reworked into the Bookish Christmas special.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bookish: The Crown of Destiny review \u2013 silly crime-solving fun with crypts, codes \u2026 and a fatal crossword feud",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/bookish-the-crown-of-destiny-review-mark-gatiss",
+    "published_date": "2026-12-16"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "answer": "MIAMI",
+   "clue": "The prime minister spoke to reporters about his policy plans as he departed from a summit held in this Florida city.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham admits he will cut public spending to fund 10-year plan",
+    "url": "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
+    "published_date": "2026-12-16"
+   }
+  },
+  {
    "id": "8A",
    "direction": "across",
    "row": 9,
-   "col": 6,
-   "answer": "DOHA",
-   "clue": "The Intercontinental Cup was staged in this city's outer reaches.",
-   "topic": "sports",
+   "col": 1,
+   "answer": "BRUSSELS",
+   "clue": "This European entity outlines four distinct options for ties with the UK, including the status quo and a customs union.",
+   "topic": "current_affairs",
    "source": {
-    "title": "Intercontinental Cup masks real game played by football\u2019s powerbrokers in Doha",
-    "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
+    "title": "What to expect in Andy Burnham\u2019s 10-year plan",
+    "url": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
     "published_date": "2026-12-16"
    }
   }
@@ -131,35 +131,31 @@
    "persona": "sports_fan",
    "attempts": [
     {
+     "word": "2A",
+     "guess": "TIMBER"
+    },
+    {
      "word": "3D",
-     "guess": "GIANNINFANTINO"
+     "guess": "BOWES"
+    },
+    {
+     "word": "1D",
+     "guess": "MESSIAH"
     },
     {
      "word": "4D",
-     "guess": "FLEMING"
+     "guess": "QUINN"
     },
     {
-     "word": "5D",
-     "guess": "ARSENAL"
+     "word": "5A",
+     "guess": ""
     },
     {
      "word": "6D",
-     "guess": "VIENNA"
-    },
-    {
-     "word": "8A",
-     "guess": "DOHA"
+     "guess": ""
     },
     {
      "word": "7A",
-     "guess": "MUSEUMS"
-    },
-    {
-     "word": "2D",
-     "guess": "CONRAN"
-    },
-    {
-     "word": "1A",
      "guess": ""
     }
    ],
@@ -170,79 +166,79 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "SUZUKI"
-    },
-    {
-     "word": "4D",
-     "guess": "FLEMING"
-    },
-    {
-     "word": "8A",
-     "guess": "DOHA"
+     "word": "1D",
+     "guess": "MESSIAH"
     },
     {
      "word": "3D",
-     "guess": "INFANTINO"
+     "guess": "BOWES"
     },
     {
-     "word": "6D",
-     "guess": "VIENNA"
+     "word": "2A",
+     "guess": "TIMBER"
     },
     {
-     "word": "7A",
-     "guess": "HOPKIN"
-    },
-    {
-     "word": "5D",
-     "guess": "ARSENAL"
-    },
-    {
-     "word": "1A",
-     "guess": ""
-    }
-   ],
-   "gave_up": false,
-   "words_solved": 6
-  },
-  {
-   "persona": "current_affairs_fan",
-   "attempts": [
-    {
-     "word": "1A",
-     "guess": "MISSION"
+     "word": "5A",
+     "guess": "SPAGHETTI"
     },
     {
      "word": "4D",
-     "guess": "FLEMING"
+     "guess": "QUINN"
     },
     {
      "word": "6D",
-     "guess": "VIENNA"
-    },
-    {
-     "word": "5D",
-     "guess": "ARSENAL"
-    },
-    {
-     "word": "8A",
-     "guess": "DOHA"
-    },
-    {
-     "word": "2D",
-     "guess": "SUZUKI"
-    },
-    {
-     "word": "3D",
-     "guess": "INFANTINO"
+     "guess": "GATISS"
     },
     {
      "word": "7A",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "8A",
      "guess": ""
     }
    ],
    "gave_up": false,
    "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "1D",
+     "guess": "MESSIAH"
+    },
+    {
+     "word": "4D",
+     "guess": "QUINN"
+    },
+    {
+     "word": "3D",
+     "guess": "BOWES"
+    },
+    {
+     "word": "2A",
+     "guess": "TIMBER"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
   }
  ]
 }

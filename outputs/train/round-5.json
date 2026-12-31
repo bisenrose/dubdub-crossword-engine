@@ -2,15 +2,15 @@
  "puzzle_id": "round-5",
  "news_date": "2026-12-19",
  "grid": [
-  "##TINASHE",
-  "######T##",
-  "#D#S#FROG",
-  "#E#O##I#L",
-  "#T#L##C#A",
-  "#O#A##T#S",
-  "BURNHAM#G",
-  "#R#K##A#O",
-  "##NEVIS#W"
+  "##CHIMNEY",
+  "##H######",
+  "F#ARTETA#",
+  "U#R####R#",
+  "E#L##G#T#",
+  "N#E#HANEY",
+  "T#S##K#X#",
+  "E####P###",
+  "SAKAMOTO#"
  ],
  "words": [
   {
@@ -18,22 +18,8 @@
    "direction": "across",
    "row": 1,
    "col": 3,
-   "answer": "TINASHE",
-   "clue": "Pop star who rebuilt her career in an idiosyncratic way to release her album Popstar.",
-   "topic": "entertainment",
-   "source": {
-    "title": "Rawness, extremes and pop stars going for broke: 2026\u2019s most thrilling music existed far from the sluggish, broken charts",
-    "url": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
-    "published_date": "2026-12-19"
-   }
-  },
-  {
-   "id": "2D",
-   "direction": "down",
-   "row": 1,
-   "col": 7,
-   "answer": "STRICTMAS",
-   "clue": "Holiday greeting used by the author ahead of a festive show.",
+   "answer": "CHIMNEY",
+   "clue": "This household rooftop fixture is humorously referenced by the author when describing their disappearance back up into it with a sack of sequins.",
    "topic": "entertainment",
    "source": {
     "title": "Strictly Come Dancing: winners crowned in high-scoring final \u2013 as it happened",
@@ -42,16 +28,44 @@
    }
   },
   {
-   "id": "3D",
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "CHARLES",
+   "clue": "The sovereign varied the location of his annual Christmas message to broadcast from his Grade II-listed Georgian country mansion.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "King Charles to give Christmas message from Highgrove home for first time",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "2D",
    "direction": "down",
    "row": 3,
-   "col": 2,
-   "answer": "DETOUR",
-   "clue": "Album co-produced by the leftfield electronic duo Frost Children.",
-   "topic": "entertainment",
+   "col": 1,
+   "answer": "FUENTES",
+   "clue": "An influential white supremacist streamer encouraged his followers to attend a political convention and heckle the US vice-president.",
+   "topic": "current_affairs",
    "source": {
-    "title": "Rawness, extremes and pop stars going for broke: 2026\u2019s most thrilling music existed far from the sluggish, broken charts",
-    "url": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
+    "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+    "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "ARTETA",
+   "clue": "This Arsenal manager reflects on his seventh anniversary in charge and early morning habits.",
+   "topic": "sports",
+   "source": {
+    "title": "\u2018I am very grateful\u2019: no seven-year itch for Arsenal\u2019s milestone man Mikel Arteta",
+    "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
     "published_date": "2026-12-19"
    }
   },
@@ -59,69 +73,55 @@
    "id": "4D",
    "direction": "down",
    "row": 3,
-   "col": 4,
-   "answer": "SOLANKE",
-   "clue": "The Spurs forward squandered two clear chances against his former club.",
+   "col": 8,
+   "answer": "ARTEX",
+   "clue": "An ethical hacker at Sophos used this autonomous AI hacking product to test client systems and highlight the rising wave of cyber-attacks.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
+    "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "GAKPO",
+   "clue": "This Netherlands international scored twice to deliver an important win for Andoni Iraola\u2019s team.",
    "topic": "sports",
    "source": {
-    "title": "Unhappy De Zerbi says Spurs denied \u2018clear penalty\u2019 in defeat at Liverpool",
-    "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+    "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+    "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
     "published_date": "2026-12-19"
    }
   },
   {
-   "id": "5A",
+   "id": "6A",
    "direction": "across",
-   "row": 3,
-   "col": 6,
-   "answer": "FROG",
-   "clue": "A witness reported that the ride accident involving multiple injuries appeared to happen on a spinning attraction called Jumpin'.",
-   "topic": "current_affairs",
+   "row": 6,
+   "col": 5,
+   "answer": "HANEY",
+   "clue": "This three-weight boxing champion from the San Francisco Bay Area held the WBO welterweight title.",
+   "topic": "sports",
    "source": {
-    "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-    "published_date": "2026-12-19"
-   }
-  },
-  {
-   "id": "6D",
-   "direction": "down",
-   "row": 3,
-   "col": 9,
-   "answer": "GLASGOW",
-   "clue": "An indoor festive fairground event in this Scottish city will remain shut for the winter following a serious ride accident.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+    "title": "Devin Haney and Liam Paro turn hostile over Vada dispute as welterweight clarity beckons",
+    "url": "https://www.theguardian.com/sport/2026/dec/19/devin-haney-liam-paro-preview-unification-vada-testing-dispute",
     "published_date": "2026-12-19"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 7,
-   "col": 1,
-   "answer": "BURNHAM",
-   "clue": "Andy demanded that unauthorised government briefings directed against the palace cease immediately.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Burnham demands anonymous briefings against King Charles \u2018stop immediately\u2019",
-    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-    "published_date": "2026-12-19"
-   }
-  },
-  {
-   "id": "8A",
-   "direction": "across",
    "row": 9,
-   "col": 3,
-   "answer": "NEVIS",
-   "clue": "A crypto mogul's contentious plan to build a private luxury enclave has sparked local outrage on this Caribbean island.",
-   "topic": "current_affairs",
+   "col": 1,
+   "answer": "SAKAMOTO",
+   "clue": "This Japanese winger proved to be an unlikely candidate to nod in a late corner for Coventry.",
+   "topic": "sports",
    "source": {
-    "title": "\u2018An act of war\u2019: why a crypto mogul\u2019s plan for a private Caribbean enclave is causing outrage",
-    "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+    "title": "Sakamoto grabs late point for Coventry as Bournemouth\u2019s struggles continue",
+    "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
     "published_date": "2026-12-19"
    }
   }
@@ -131,31 +131,31 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "4D",
-     "guess": "SOLANKE"
+     "word": "3A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5D",
+     "guess": "GAKPO"
+    },
+    {
+     "word": "6A",
+     "guess": "HANEY"
     },
     {
      "word": "7A",
-     "guess": "BURNHAM"
+     "guess": "SAKAMOTO"
     },
     {
-     "word": "6D",
-     "guess": "GLASGOW"
-    },
-    {
-     "word": "5A",
-     "guess": "FROG"
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "3D",
-     "guess": ""
+     "word": "1D",
+     "guess": "HIGHGRO"
     },
     {
      "word": "2D",
+     "guess": "VANCE"
+    },
+    {
+     "word": "1A",
      "guess": ""
     }
    ],
@@ -166,79 +166,79 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "7A",
-     "guess": "BURNHAM"
+     "word": "1A",
+     "guess": "CHIMNEY"
     },
     {
-     "word": "6D",
-     "guess": "GLASGOW"
+     "word": "1D",
+     "guess": "HIGHGROVE"
+    },
+    {
+     "word": "3A",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "5D",
+     "guess": "GAKPO"
+    },
+    {
+     "word": "7A",
+     "guess": "SAKAMOTO"
     },
     {
      "word": "2D",
-     "guess": "MERRYSTRICTMAS"
+     "guess": "VANCE"
     },
     {
-     "word": "5A",
-     "guess": "FROG"
+     "word": "6A",
+     "guess": ""
     },
     {
      "word": "4D",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "3D",
-     "guess": ""
-    },
-    {
-     "word": "1A",
-     "guess": ""
+     "guess": "AGENT"
     }
    ],
-   "gave_up": true,
-   "words_solved": 3
+   "gave_up": false,
+   "words_solved": 4
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "6D",
-     "guess": "GLASGOW"
-    },
-    {
-     "word": "7A",
-     "guess": "BURNHAM"
-    },
-    {
-     "word": "8A",
-     "guess": "NEVIS"
-    },
-    {
-     "word": "5A",
-     "guess": ""
+     "word": "1D",
+     "guess": "HIGHGROVE"
     },
     {
      "word": "2D",
-     "guess": "BAHHUMBUGS"
+     "guess": "FUENTES"
+    },
+    {
+     "word": "3A",
+     "guess": "ARTETA"
     },
     {
      "word": "4D",
-     "guess": "SOLANKE"
+     "guess": "ARTEX"
+    },
+    {
+     "word": "5D",
+     "guess": "GAKPO"
+    },
+    {
+     "word": "7A",
+     "guess": "SAKAMOTO"
+    },
+    {
+     "word": "6A",
+     "guess": "HARES"
     },
     {
      "word": "1A",
      "guess": ""
-    },
-    {
-     "word": "3D",
-     "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 4
+   "words_solved": 5
   }
  ]
 }

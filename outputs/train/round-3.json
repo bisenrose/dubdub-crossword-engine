@@ -2,28 +2,28 @@
  "puzzle_id": "round-3",
  "news_date": "2026-12-17",
  "grid": [
-  "#HEARTS##",
-  "###R#####",
-  "B##T###E#",
-  "U##E###V#",
-  "R##TRIBE#",
-  "NUSA###R#",
-  "H######T#",
-  "A#####COD",
-  "MOYES##N#"
+  "###DURHAM",
+  "##M#####A",
+  "GRAMMYS#R",
+  "I#S#A###L",
+  "U#S#M###E",
+  "F#I#DERBY",
+  "F#E#A####",
+  "R###N####",
+  "E#LEIPZIG"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 2,
-   "answer": "HEARTS",
-   "clue": "This Scottish side qualified for the playoffs with a victory in Cyprus after hanging on for results elsewhere.",
+   "col": 4,
+   "answer": "DURHAM",
+   "clue": "Emilio Gay has been in the team long enough that some want to move on to his teammate Ben McKinney from this county when fit.",
    "topic": "sports",
    "source": {
-    "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale \u2013 as it happened",
-    "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
+    "title": "Duckett and Gay offer glimpse of a new England before familiar clatter of wickets",
+    "url": "https://www.theguardian.com/sport/2026/dec/17/for-two-happy-hours-it-was-possible-to-forget-who-england-have-been-and-dream-of-who-they-can-become",
     "published_date": "2026-12-17"
    }
   },
@@ -31,27 +31,41 @@
    "id": "2D",
    "direction": "down",
    "row": 1,
-   "col": 4,
-   "answer": "ARTETA",
-   "clue": "This manager would like to add another attacker to his squad as his club attempts to win back-to-back league titles.",
-   "topic": "sports",
+   "col": 9,
+   "answer": "MARLEY",
+   "clue": "This iconic artist played the final Garden Party event at Crystal Palace Bowl just a year before his death.",
+   "topic": "entertainment",
    "source": {
-    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-    "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+    "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+    "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
     "published_date": "2026-12-17"
    }
   },
   {
    "id": "3D",
    "direction": "down",
-   "row": 3,
-   "col": 1,
-   "answer": "BURNHAM",
-   "clue": "The political figure who proposed a 10-year strategy to restructure the UK welfare system with tiered payments.",
+   "row": 2,
+   "col": 3,
+   "answer": "MASSIE",
+   "clue": "This Republican congressman sponsored the transparency legislation and called the president's veto irrational.",
    "topic": "current_affairs",
    "source": {
-    "title": "Higher benefits for people who have paid into system under Burnham\u2019s plan",
-    "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+    "title": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "GRAMMYS",
+   "clue": "At this 2026 ceremony, Billie Eilish accepted song of the year and Bad Bunny made history.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+    "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
     "published_date": "2026-12-17"
    }
   },
@@ -59,9 +73,37 @@
    "id": "4D",
    "direction": "down",
    "row": 3,
-   "col": 8,
-   "answer": "EVERTON",
-   "clue": "This Premier League club secured their spot in the Carabao Cup semi-finals after overcoming Fleetwood.",
+   "col": 1,
+   "answer": "GIUFFRE",
+   "clue": "An Epstein victim who made allegations that she was required to have sex with a certain prince three times.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Epstein: Secrets, Power and Lies With Emily Maitlis review \u2013 she took on Andrew \u2026 now she\u2019s digging into the files",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/jeffrey-epstein-secrets-power-and-lies-with-emily-maitlis-review-channel-4",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "MAMDANI",
+   "clue": "This mayor championed a landmark piece of legislation designed to rein in major delivery operations in the city.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "DERBY",
+   "clue": "There is potential for this type of local Merseyside clash in the final if results go a certain way.",
    "topic": "sports",
    "source": {
     "title": "Everton to play Man City in semi-finals after ending Fleetwood\u2019s Carabao Cup dream \u2013 as it happened",
@@ -70,58 +112,16 @@
    }
   },
   {
-   "id": "5A",
+   "id": "7A",
    "direction": "across",
-   "row": 5,
-   "col": 4,
-   "answer": "TRIBE",
-   "clue": "This debutant enjoyed every minute of his remarkable international outing despite taking a 90mph blow to the body.",
-   "topic": "sports",
-   "source": {
-    "title": "Asa Tribe \u2018enjoying every minute\u2019 of remarkable England debut in South Africa",
-    "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
-    "published_date": "2026-12-17"
-   }
-  },
-  {
-   "id": "6A",
-   "direction": "across",
-   "row": 6,
-   "col": 1,
-   "answer": "NUSA",
-   "clue": "This winger's German club made it clear he will not be leaving during the January transfer window despite Premier League interest.",
+   "row": 9,
+   "col": 3,
+   "answer": "LEIPZIG",
+   "clue": "This German club made it clear that Antonio Nusa will not be leaving during the January transfer window.",
    "topic": "sports",
    "source": {
     "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
     "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
-    "published_date": "2026-12-17"
-   }
-  },
-  {
-   "id": "7A",
-   "direction": "across",
-   "row": 8,
-   "col": 7,
-   "answer": "COD",
-   "clue": "Fans of this particular military-themed nickname experienced a cup heroics disappointment against Premier League opposition.",
-   "topic": "sports",
-   "source": {
-    "title": "Barry at the double as dominant Everton end Fleetwood\u2019s Carabao Cup adventure",
-    "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
-    "published_date": "2026-12-17"
-   }
-  },
-  {
-   "id": "8A",
-   "direction": "across",
-   "row": 9,
-   "col": 1,
-   "answer": "MOYES",
-   "clue": "This manager was forced to watch from the directors' box due to a suspension rather than being in the dugout.",
-   "topic": "sports",
-   "source": {
-    "title": "Barry at the double as dominant Everton end Fleetwood\u2019s Carabao Cup adventure",
-    "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
     "published_date": "2026-12-17"
    }
   }
@@ -131,118 +131,118 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "7A",
-     "guess": "COD"
-    },
-    {
-     "word": "5A",
-     "guess": "TRIBE"
-    },
-    {
      "word": "6A",
-     "guess": "NUSA"
-    },
-    {
-     "word": "4D",
-     "guess": "EVERTON"
-    },
-    {
-     "word": "1A",
-     "guess": "HEARTS"
-    },
-    {
-     "word": "8A",
-     "guess": "MOYES"
-    },
-    {
-     "word": "2D",
-     "guess": "ARTETA"
-    },
-    {
-     "word": "3D",
-     "guess": "BURNHAM"
-    }
-   ],
-   "gave_up": false,
-   "words_solved": 8
-  },
-  {
-   "persona": "entertainment_fan",
-   "attempts": [
-    {
-     "word": "4D",
-     "guess": "EVERTON"
-    },
-    {
-     "word": "5A",
-     "guess": "TRIBE"
-    },
-    {
-     "word": "6A",
-     "guess": "NUSA"
+     "guess": "DERBY"
     },
     {
      "word": "7A",
-     "guess": "COD"
-    },
-    {
-     "word": "3D",
-     "guess": "BURNHAM"
-    },
-    {
-     "word": "2D",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
+     "guess": "LEIPZIG"
     },
     {
      "word": "1A",
+     "guess": "DURHAM"
+    },
+    {
+     "word": "5D",
+     "guess": "MAMDANI"
+    },
+    {
+     "word": "2D",
+     "guess": "MAMDANI"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "GRAMMYS"
+    },
+    {
+     "word": "4D",
      "guess": ""
     }
    ],
    "gave_up": false,
    "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "GRAMMYS"
+    },
+    {
+     "word": "2D",
+     "guess": "MARLEY"
+    },
+    {
+     "word": "4D",
+     "guess": "GIUFFRE"
+    },
+    {
+     "word": "5D",
+     "guess": "MAMDANI"
+    },
+    {
+     "word": "7A",
+     "guess": "LEIPZIG"
+    },
+    {
+     "word": "6A",
+     "guess": "DERBY"
+    },
+    {
+     "word": "1A",
+     "guess": "DURHAM"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
      "word": "3D",
-     "guess": "BURNHAM"
+     "guess": "MASSIE"
     },
     {
-     "word": "4D",
-     "guess": "EVERTON"
-    },
-    {
-     "word": "6A",
-     "guess": "NUSA"
+     "word": "5D",
+     "guess": "MAMDANI"
     },
     {
      "word": "7A",
-     "guess": "FLE"
+     "guess": "LEIPZIG"
     },
     {
-     "word": "5A",
-     "guess": "TRIBE"
+     "word": "6A",
+     "guess": "DERBY"
     },
     {
-     "word": "2D",
-     "guess": "ARTETA"
-    },
-    {
-     "word": "1A",
+     "word": "4D",
      "guess": ""
     },
     {
-     "word": "8A",
+     "word": "1A",
+     "guess": "DURHAM"
+    },
+    {
+     "word": "2D",
+     "guess": "MARLEY"
+    },
+    {
+     "word": "4A",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 5
+   "words_solved": 6
   }
  ]
 }

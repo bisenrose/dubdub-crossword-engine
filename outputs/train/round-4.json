@@ -2,94 +2,24 @@
  "puzzle_id": "round-4",
  "news_date": "2026-12-18",
  "grid": [
-  "##BELGIUM",
-  "####U####",
-  "BRENTFORD",
-  "I#L#N####",
-  "L#T#I#B##",
-  "B#O#CMAT#",
-  "A#N#K#K##",
-  "O#####E##",
-  "####SHREW"
+  "#B####A#L",
+  "GARNETT#U",
+  "#K####L#T",
+  "#E#MCCAIN",
+  "#R####N#I",
+  "###S##T#C",
+  "SOUTHWARK",
+  "###E#####",
+  "##UPDIKE#"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
-   "row": 1,
-   "col": 3,
-   "answer": "BELGIUM",
-   "clue": "This national side spent years at the very top of the global rankings under their former Spanish coach.",
-   "topic": "sports",
-   "source": {
-    "title": "Roberto Mart\u00ednez is polite, pleasant and an uninspiring choice to lead the USMNT",
-    "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
-    "published_date": "2026-12-18"
-   }
-  },
-  {
-   "id": "2D",
+   "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 5,
-   "answer": "LUTNICK",
-   "clue": "Commerce secretary whose testimony before the Senate banking committee drew sharp criticism.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "And the award for passing the buck goes to \u2026 Howard Lutnick\u2019s Nvidia testimony",
-    "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
-    "published_date": "2026-12-18"
-   }
-  },
-  {
-   "id": "3A",
-   "direction": "across",
-   "row": 3,
-   "col": 1,
-   "answer": "BRENTFORD",
-   "clue": "This Premier League team hosts Newcastle at the Gtech Community Stadium with Tom Bramall officiating the Saturday fixture.",
-   "topic": "sports",
-   "source": {
-    "title": "Premier League team news: predicted lineups for the weekend action",
-    "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
-    "published_date": "2026-12-18"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 3,
-   "col": 1,
-   "answer": "BILBAO",
-   "clue": "Early international expansion site for the Guggenheim museum in Spain.",
-   "topic": "entertainment",
-   "source": {
-    "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-    "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
-    "published_date": "2026-12-18"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 3,
-   "col": 3,
-   "answer": "ELTON",
-   "clue": "Veteran recording artist who broke records with a very long path to the UK number one spot.",
-   "topic": "entertainment",
-   "source": {
-    "title": "Elton John breaks Kate Bush\u2019s record for longest path to UK No 1 with Step Into Christmas",
-    "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
-    "published_date": "2026-12-18"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 5,
-   "col": 7,
+   "col": 2,
    "answer": "BAKER",
-   "clue": "Sonny delivered a destructive bowling performance just days after securing a massive IPL payday.",
+   "clue": "This fast bowler secured a major IPL deal before delivering a destructive performance against South Africa.",
    "topic": "sports",
    "source": {
     "title": "South Africa admit they were \u2018well and truly outplayed\u2019 by Baker and England",
@@ -98,12 +28,68 @@
    }
   },
   {
-   "id": "6A",
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "ATLANTA",
+   "clue": "This city hosted a college football matchup between Georgia Tech and Wake Forest.",
+   "topic": "sports",
+   "source": {
+    "title": "You went to a game with your partner. Now your relationship is a reality TV show",
+    "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "LUTNICK",
+   "clue": "The commerce secretary who testified before the Senate banking committee regarding advanced chips.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "And the award for passing the buck goes to \u2026 Howard Lutnick\u2019s Nvidia testimony",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "4A",
    "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "GARNETT",
+   "clue": "The US district judge who handed down the prison sentence in Manhattan.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO \u2013 as it happened",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "MCCAIN",
+   "clue": "The curator of vertebrates who collected the specimens and analyzed the new mammal.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Scientists discover first new land mammal in the US for 88 years",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
    "row": 6,
-   "col": 5,
-   "answer": "CMAT",
-   "clue": "Collaborator who reworked a festive hit with Elton John for Amazon Music.",
+   "col": 4,
+   "answer": "STEP",
+   "clue": "This holiday-themed single achieved a historic chart milestone over fifty years after its initial public release.",
    "topic": "entertainment",
    "source": {
     "title": "Elton John breaks Kate Bush\u2019s record for longest path to UK No 1 with Step Into Christmas",
@@ -114,14 +100,28 @@
   {
    "id": "7A",
    "direction": "across",
-   "row": 9,
-   "col": 5,
-   "answer": "SHREW",
-   "clue": "Tiny mammal representing the first new US land mammal discovery in decades.",
-   "topic": "current_affairs",
+   "row": 7,
+   "col": 1,
+   "answer": "SOUTHWARK",
+   "clue": "Residents in this London borough are protesting council plans to expand a cemetery into a local park.",
+   "topic": "sports",
    "source": {
-    "title": "Scientists discover first new land mammal in the US for 88 years",
-    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+    "title": "Dead ball experts: a story of life, death and a football pitch in a London park",
+    "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "UPDIKE",
+   "clue": "This author's Rabbit books are mentioned in relation to life, death, and spatial themes.",
+   "topic": "sports",
+   "source": {
+    "title": "Dead ball experts: a story of life, death and a football pitch in a London park",
+    "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
     "published_date": "2026-12-18"
    }
   }
@@ -131,113 +131,113 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "5D",
+     "word": "1D",
      "guess": "BAKER"
     },
     {
-     "word": "3A",
-     "guess": "BRENTFORD"
-    },
-    {
-     "word": "1A",
-     "guess": "BELGIUM"
-    },
-    {
-     "word": "2D",
-     "guess": "LUTNICK"
-    },
-    {
-     "word": "3D",
-     "guess": "BILBAO"
-    },
-    {
-     "word": "4D",
-     "guess": "ELTON"
-    },
-    {
-     "word": "6A",
-     "guess": ""
+     "word": "6D",
+     "guess": "STEP"
     },
     {
      "word": "7A",
+     "guess": "SOUTHWARK"
+    },
+    {
+     "word": "2D",
+     "guess": "ATLANTA"
+    },
+    {
+     "word": "8A",
+     "guess": "UPDIKE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
      "guess": ""
     }
    ],
-   "gave_up": false,
-   "words_solved": 6
+   "gave_up": true,
+   "words_solved": 5
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
+     "word": "6D",
+     "guess": "STEP"
+    },
+    {
      "word": "3D",
-     "guess": "BILBAO"
+     "guess": "LUTNICK"
     },
     {
-     "word": "6A",
-     "guess": "CMAT"
+     "word": "4A",
+     "guess": ""
     },
     {
-     "word": "4D",
-     "guess": "ELTON"
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "UPDIKE"
     },
     {
      "word": "2D",
-     "guess": "LUTNICK"
+     "guess": ""
     },
     {
      "word": "7A",
      "guess": ""
-    },
-    {
-     "word": "3A",
-     "guess": "BRENTFORD"
-    },
-    {
-     "word": "1A",
-     "guess": "SPAIN"
-    },
-    {
-     "word": "5D",
-     "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 5
+   "words_solved": 3
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "2D",
+     "word": "3D",
      "guess": "LUTNICK"
     },
     {
+     "word": "4A",
+     "guess": "GARNETT"
+    },
+    {
+     "word": "6D",
+     "guess": "STEP"
+    },
+    {
+     "word": "5A",
+     "guess": "MCCAIN"
+    },
+    {
+     "word": "1D",
+     "guess": "DIZZY"
+    },
+    {
+     "word": "8A",
+     "guess": "UPDIKE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
      "word": "7A",
-     "guess": "SHREW"
-    },
-    {
-     "word": "4D",
-     "guess": "ELTON"
-    },
-    {
-     "word": "3D",
-     "guess": "BILBAO"
-    },
-    {
-     "word": "6A",
-     "guess": "CHLO"
-    },
-    {
-     "word": "3A",
-     "guess": "BRENTFORD"
-    },
-    {
-     "word": "1A",
-     "guess": "SPAIN"
-    },
-    {
-     "word": "5D",
      "guess": ""
     }
    ],

@@ -3,22 +3,25 @@
   "label": "Round 1",
   "date": "2026-12-15",
   "plan": {
-   "mix_wanted": null,
-   "mix_mismatch": 0,
+   "grids_compared": 1,
+   "mix": {
+    "body:current_affairs": 5,
+    "headline:entertainment": 1,
+    "body:entertainment": 2
+   },
+   "test_solved": {
+    "sports_fan": 3,
+    "entertainment_fan": 4,
+    "current_affairs_fan": 5
+   },
    "predicted_solves": {},
-   "candidates": 30,
-   "available": {
-    "headline:sports": 5,
-    "body:sports": 7,
-    "body:entertainment": 7,
-    "headline:entertainment": 3,
-    "body:current_affairs": 8
-   }
+   "chance_on_target": {},
+   "candidates": 28
   },
   "result": {
    "solved": {
-    "sports_fan": 5,
-    "entertainment_fan": 5,
+    "sports_fan": 3,
+    "entertainment_fan": 3,
     "current_affairs_fan": 6
    },
    "gave_up": {
@@ -26,33 +29,37 @@
     "entertainment_fan": false,
     "current_affairs_fan": false
    },
-   "in_target": 3,
-   "distance_from_target": 0.0
+   "in_target": 1,
+   "distance_from_target": 4.0
   },
   "changes": {
    "round": 1,
    "solve_rates": {
-    "in|headline": 0.8,
-    "in|body": 0.86,
-    "out|headline": 0.75,
-    "out|body": 0.33,
-    "sports_fan": {
-     "in|headline": 0.87,
-     "in|body": 0.89,
-     "out|headline": 0.6,
-     "out|body": 0.42
+    "pooled": {
+     "in|yes": 0.88,
+     "in|no": 0.25,
+     "out|yes": 0.75,
+     "out|no": 0.17
     },
-    "entertainment_fan": {
-     "in|headline": 0.84,
-     "in|body": 0.9,
-     "out|headline": 0.83,
-     "out|body": 0.19
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.8,
-     "in|body": 0.9,
-     "out|headline": 0.86,
-     "out|body": 0.33
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.88,
+      "in|no": 0.25,
+      "out|yes": 0.86,
+      "out|no": 0.07
+     },
+     "entertainment_fan": {
+      "in|yes": 0.92,
+      "in|no": 0.2,
+      "out|yes": 0.67,
+      "out|no": 0.1
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.94,
+      "in|no": 0.2,
+      "out|yes": 0.8,
+      "out|no": 0.28
+     }
     },
     "bias": {
      "sports_fan": 0.0,
@@ -61,27 +68,31 @@
     }
    },
    "rates_before": {
-    "in|headline": 0.5,
-    "in|body": 0.5,
-    "out|headline": 0.5,
-    "out|body": 0.5,
-    "sports_fan": {
-     "in|headline": 0.5,
-     "in|body": 0.5,
-     "out|headline": 0.5,
-     "out|body": 0.5
+    "pooled": {
+     "in|yes": 0.5,
+     "in|no": 0.5,
+     "out|yes": 0.5,
+     "out|no": 0.5
     },
-    "entertainment_fan": {
-     "in|headline": 0.5,
-     "in|body": 0.5,
-     "out|headline": 0.5,
-     "out|body": 0.5
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.5,
-     "in|body": 0.5,
-     "out|headline": 0.5,
-     "out|body": 0.5
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.5,
+      "in|no": 0.5,
+      "out|yes": 0.5,
+      "out|no": 0.5
+     },
+     "entertainment_fan": {
+      "in|yes": 0.5,
+      "in|no": 0.5,
+      "out|yes": 0.5,
+      "out|no": 0.5
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.5,
+      "in|no": 0.5,
+      "out|yes": 0.5,
+      "out|no": 0.5
+     }
     },
     "bias": {
      "sports_fan": 0.0,
@@ -89,44 +100,49 @@
      "current_affairs_fan": 0.0
     }
    },
-   "guidelines_added": [],
+   "guidelines_added": [
+    "Make entertainment and body-text clues more direct to help personas solve words outside their primary reading topics."
+   ],
    "guidelines_dropped": [],
-   "diagnosis": "The personas performed well, all hitting the target range of 5-6 solved words. FALCONS and SHARD were solved by sports and entertainment fans respectively via body text access, while ASLEF and LOWELL were correctly restricted to the current affairs fan because they appeared only in the body of a current affairs article.",
-   "change_summary": "No guideline changes needed as all personas successfully met the target score range.",
-   "next_scores": "sports_fan 4/8, entertainment_fan 6/8, current_affairs_fan 7/8"
+   "diagnosis": "The sports_fan and entertainment_fan personas struggled, scoring only 3/8 each, while current_affairs_fan scored 6/8 and was on target. Entertainment and body-text clues like MAHMOOD, ACAS, PALIN, and SPARROW proved too difficult because they required reading full articles that these personas skipped, or featured overly obscure phrasing.",
+   "change_summary": "Added a guideline to make entertainment and body-text clues more direct.",
+   "next_scores": "sports_fan 4/8, entertainment_fan 7/8, current_affairs_fan 5/8"
   }
  },
  {
   "label": "Round 2",
   "date": "2026-12-16",
   "plan": {
-   "mix_wanted": {
-    "headline:sports": 4,
-    "body:sports": 1,
-    "body:entertainment": 2,
-    "body:current_affairs": 1
-   },
-   "mix_mismatch": 0,
-   "predicted_solves": {
-    "sports_fan": 5.6,
-    "entertainment_fan": 5.5,
-    "current_affairs_fan": 5.3
-   },
-   "candidates": 31,
-   "available": {
-    "headline:sports": 6,
-    "body:sports": 3,
-    "body:entertainment": 6,
-    "headline:entertainment": 5,
+   "grids_compared": 120,
+   "mix": {
+    "headline:entertainment": 1,
+    "headline:sports": 1,
+    "body:entertainment": 3,
     "headline:current_affairs": 1,
-    "body:current_affairs": 10
-   }
+    "body:current_affairs": 2
+   },
+   "test_solved": {
+    "sports_fan": 6,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 5
+   },
+   "predicted_solves": {
+    "sports_fan": 5.3,
+    "entertainment_fan": 5.2,
+    "current_affairs_fan": 5.0
+   },
+   "chance_on_target": {
+    "sports_fan": 0.76,
+    "entertainment_fan": 0.73,
+    "current_affairs_fan": 0.63
+   },
+   "candidates": 28
   },
   "result": {
    "solved": {
     "sports_fan": 4,
-    "entertainment_fan": 6,
-    "current_affairs_fan": 7
+    "entertainment_fan": 7,
+    "current_affairs_fan": 5
    },
    "gave_up": {
     "sports_fan": true,
@@ -139,56 +155,64 @@
   "changes": {
    "round": 2,
    "solve_rates": {
-    "in|headline": 0.88,
-    "in|body": 0.68,
-    "out|headline": 0.88,
-    "out|body": 0.36,
-    "sports_fan": {
-     "in|headline": 0.95,
-     "in|body": 0.6,
-     "out|headline": 0.75,
-     "out|body": 0.29
+    "pooled": {
+     "in|yes": 0.92,
+     "in|no": 0.23,
+     "out|yes": 0.71,
+     "out|no": 0.26
     },
-    "entertainment_fan": {
-     "in|headline": 0.89,
-     "in|body": 0.69,
-     "out|headline": 0.95,
-     "out|body": 0.3
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.88,
-     "in|body": 0.8,
-     "out|headline": 0.95,
-     "out|body": 0.45
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.94,
+      "in|no": 0.23,
+      "out|yes": 0.72,
+      "out|no": 0.12
+     },
+     "entertainment_fan": {
+      "in|yes": 0.97,
+      "in|no": 0.19,
+      "out|yes": 0.75,
+      "out|no": 0.25
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.97,
+      "in|no": 0.16,
+      "out|yes": 0.72,
+      "out|no": 0.37
+     }
     },
     "bias": {
-     "sports_fan": -0.8,
-     "entertainment_fan": 0.25,
-     "current_affairs_fan": 0.85
+     "sports_fan": -0.32,
+     "entertainment_fan": 0.45,
+     "current_affairs_fan": 0.0
     }
    },
    "rates_before": {
-    "in|headline": 0.8,
-    "in|body": 0.86,
-    "out|headline": 0.75,
-    "out|body": 0.33,
-    "sports_fan": {
-     "in|headline": 0.87,
-     "in|body": 0.89,
-     "out|headline": 0.6,
-     "out|body": 0.42
+    "pooled": {
+     "in|yes": 0.88,
+     "in|no": 0.25,
+     "out|yes": 0.75,
+     "out|no": 0.17
     },
-    "entertainment_fan": {
-     "in|headline": 0.84,
-     "in|body": 0.9,
-     "out|headline": 0.83,
-     "out|body": 0.19
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.8,
-     "in|body": 0.9,
-     "out|headline": 0.86,
-     "out|body": 0.33
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.88,
+      "in|no": 0.25,
+      "out|yes": 0.86,
+      "out|no": 0.07
+     },
+     "entertainment_fan": {
+      "in|yes": 0.92,
+      "in|no": 0.2,
+      "out|yes": 0.67,
+      "out|no": 0.1
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.94,
+      "in|no": 0.2,
+      "out|yes": 0.8,
+      "out|no": 0.28
+     }
     },
     "bias": {
      "sports_fan": 0.0,
@@ -197,45 +221,48 @@
     }
    },
    "guidelines_added": [
-    "Make body-text clues for current affairs more subtle and context-dependent to reduce easy solves.",
-    "Keep sports headline clues direct and clear so the sports fan can reliably hit the target score."
+    "Add slight obfuscation or metaphor to body-text and entertainment clues to prevent them from being too easily solved by non-target personas."
    ],
    "guidelines_dropped": [],
-   "diagnosis": "Current affairs fan scored 7/8 (too easy), largely because body-text clues like MISSION were easily guessable. Meanwhile, sports fan struggled at 4/8, partially due to obscure body clues like INFANTINO and misdirections on MYSHKIN which failed across all personas.",
-   "change_summary": "Added a guideline to make current affairs body clues more subtle to lower the current affairs fan's score.",
-   "next_scores": "sports_fan 8/8, entertainment_fan 5/8, current_affairs_fan 5/8"
+   "diagnosis": "The entertainment_fan found the puzzle too easy (7/8) because body clues were too straightforward, while the sports_fan struggled (4/8) and gave up before trying the final word. Current affairs remained on target at 5/8.",
+   "change_summary": "Added a guideline to slightly obfuscate body-text and entertainment clues to balance the entertainment_fan's high score.",
+   "next_scores": "sports_fan 5/8, entertainment_fan 7/8, current_affairs_fan 6/8"
   }
  },
  {
   "label": "Round 3",
   "date": "2026-12-17",
   "plan": {
-   "mix_wanted": {
-    "headline:sports": 3,
+   "grids_compared": 120,
+   "mix": {
+    "body:sports": 2,
+    "body:entertainment": 3,
+    "body:current_affairs": 1,
     "headline:current_affairs": 1,
-    "body:sports": 4
+    "headline:sports": 1
    },
-   "mix_mismatch": 0,
+   "test_solved": {
+    "sports_fan": 6,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 6
+   },
    "predicted_solves": {
-    "sports_fan": 5.1,
-    "entertainment_fan": 5.2,
-    "current_affairs_fan": 6.4
+    "sports_fan": 4.9,
+    "entertainment_fan": 6.1,
+    "current_affairs_fan": 5.5
    },
-   "candidates": 32,
-   "available": {
-    "headline:sports": 5,
-    "body:sports": 5,
-    "headline:entertainment": 6,
-    "body:entertainment": 5,
-    "body:current_affairs": 9,
-    "headline:current_affairs": 2
-   }
+   "chance_on_target": {
+    "sports_fan": 0.71,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.6
+   },
+   "candidates": 31
   },
   "result": {
    "solved": {
-    "sports_fan": 8,
-    "entertainment_fan": 5,
-    "current_affairs_fan": 5
+    "sports_fan": 5,
+    "entertainment_fan": 7,
+    "current_affairs_fan": 6
    },
    "gave_up": {
     "sports_fan": false,
@@ -243,291 +270,327 @@
     "current_affairs_fan": false
    },
    "in_target": 2,
-   "distance_from_target": 2.0
+   "distance_from_target": 1.0
   },
   "changes": {
    "round": 3,
    "solve_rates": {
-    "in|headline": 0.9,
-    "in|body": 0.79,
-    "out|headline": 0.92,
-    "out|body": 0.32,
-    "sports_fan": {
-     "in|headline": 0.96,
-     "in|body": 0.83,
-     "out|headline": 0.85,
-     "out|body": 0.28
+    "pooled": {
+     "in|yes": 0.94,
+     "in|no": 0.27,
+     "out|yes": 0.7,
+     "out|no": 0.36
     },
-    "entertainment_fan": {
-     "in|headline": 0.91,
-     "in|body": 0.76,
-     "out|headline": 0.97,
-     "out|body": 0.27
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.92,
-     "in|body": 0.85,
-     "out|headline": 0.97,
-     "out|body": 0.36
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.97,
+      "in|no": 0.27,
+      "out|yes": 0.7,
+      "out|no": 0.16
+     },
+     "entertainment_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.24,
+      "out|yes": 0.82,
+      "out|no": 0.35
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.21,
+      "out|yes": 0.63,
+      "out|no": 0.55
+     }
     },
     "bias": {
-     "sports_fan": 0.65,
-     "entertainment_fan": 0.15,
-     "current_affairs_fan": 0.15
+     "sports_fan": -0.3,
+     "entertainment_fan": 0.68,
+     "current_affairs_fan": 0.12
     }
    },
    "rates_before": {
-    "in|headline": 0.88,
-    "in|body": 0.68,
-    "out|headline": 0.88,
-    "out|body": 0.36,
-    "sports_fan": {
-     "in|headline": 0.95,
-     "in|body": 0.6,
-     "out|headline": 0.75,
-     "out|body": 0.29
+    "pooled": {
+     "in|yes": 0.92,
+     "in|no": 0.23,
+     "out|yes": 0.71,
+     "out|no": 0.26
     },
-    "entertainment_fan": {
-     "in|headline": 0.89,
-     "in|body": 0.69,
-     "out|headline": 0.95,
-     "out|body": 0.3
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.88,
-     "in|body": 0.8,
-     "out|headline": 0.95,
-     "out|body": 0.45
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.94,
+      "in|no": 0.23,
+      "out|yes": 0.72,
+      "out|no": 0.12
+     },
+     "entertainment_fan": {
+      "in|yes": 0.97,
+      "in|no": 0.19,
+      "out|yes": 0.75,
+      "out|no": 0.25
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.97,
+      "in|no": 0.16,
+      "out|yes": 0.72,
+      "out|no": 0.37
+     }
     },
     "bias": {
-     "sports_fan": -0.8,
-     "entertainment_fan": 0.25,
-     "current_affairs_fan": 0.85
+     "sports_fan": -0.32,
+     "entertainment_fan": 0.45,
+     "current_affairs_fan": 0.0
     }
    },
    "guidelines_added": [
-    "Make sports body-text clues slightly more obscure and less direct to reduce the sports fan's overall score."
+    "Add stronger obfuscation and remove direct biographical identifiers to entertainment and body-text clues to reduce the entertainment_fan's score."
    ],
-   "guidelines_dropped": [],
-   "diagnosis": "The sports_fan scored 8/8, which is above the 5-6 target, driven by too many easy sports body and headline clues. Meanwhile, entertainment_fan and current_affairs_fan both hit the target cleanly at 5/8, showing that the current affairs adjustment from last round worked well.",
-   "change_summary": "Added a guideline to make sports body-text clues slightly more obscure to lower the sports fan's score back down to the target range.",
-   "next_scores": "sports_fan 6/8, entertainment_fan 5/8, current_affairs_fan 5/8"
+   "guidelines_dropped": [
+    "Add slight obfuscation or metaphor to body-text and entertainment clues to prevent them from being too easily solved by non-target personas."
+   ],
+   "diagnosis": "The entertainment_fan scored too high at 7/8, largely because entertainment and body clues remain too accessible. Specifically, MARLEY and GIUFFRE were solved or missed due to clarity issues, but entertainment clues overall need more obfuscation to lower the entertainment_fan's score back down to the 5-6 target range.",
+   "change_summary": "Strengthened the obfuscation guideline for entertainment and body-text clues to target the entertainment_fan's high score.",
+   "next_scores": "sports_fan 5/8, entertainment_fan 3/8, current_affairs_fan 5/8"
   }
  },
  {
   "label": "Round 4",
   "date": "2026-12-18",
   "plan": {
-   "mix_wanted": {
+   "grids_compared": 120,
+   "mix": {
     "headline:sports": 1,
-    "headline:entertainment": 1,
+    "body:sports": 3,
     "headline:current_affairs": 1,
-    "body:sports": 2,
-    "body:entertainment": 2,
-    "body:current_affairs": 1
+    "body:current_affairs": 2,
+    "headline:entertainment": 1
    },
-   "mix_mismatch": 0,
+   "test_solved": {
+    "sports_fan": 6,
+    "entertainment_fan": 4,
+    "current_affairs_fan": 6
+   },
    "predicted_solves": {
-    "sports_fan": 5.7,
-    "entertainment_fan": 5.3,
-    "current_affairs_fan": 5.2
+    "sports_fan": 5.3,
+    "entertainment_fan": 5.5,
+    "current_affairs_fan": 6.0
    },
-   "candidates": 48,
-   "available": {
-    "headline:sports": 6,
-    "body:sports": 16,
-    "body:entertainment": 9,
-    "headline:entertainment": 3,
-    "body:current_affairs": 13,
-    "headline:current_affairs": 1
-   }
+   "chance_on_target": {
+    "sports_fan": 0.76,
+    "entertainment_fan": 0.57,
+    "current_affairs_fan": 0.59
+   },
+   "candidates": 24
   },
   "result": {
    "solved": {
-    "sports_fan": 6,
-    "entertainment_fan": 5,
+    "sports_fan": 5,
+    "entertainment_fan": 3,
     "current_affairs_fan": 5
    },
    "gave_up": {
-    "sports_fan": false,
+    "sports_fan": true,
     "entertainment_fan": false,
     "current_affairs_fan": false
    },
-   "in_target": 3,
-   "distance_from_target": 0.0
+   "in_target": 2,
+   "distance_from_target": 2.0
   },
   "changes": {
    "round": 4,
    "solve_rates": {
-    "in|headline": 0.91,
-    "in|body": 0.85,
-    "out|headline": 0.83,
-    "out|body": 0.36,
-    "sports_fan": {
-     "in|headline": 0.96,
-     "in|body": 0.89,
-     "out|headline": 0.85,
-     "out|body": 0.32
+    "pooled": {
+     "in|yes": 0.95,
+     "in|no": 0.31,
+     "out|yes": 0.67,
+     "out|no": 0.22
     },
-    "entertainment_fan": {
-     "in|headline": 0.93,
-     "in|body": 0.86,
-     "out|headline": 0.85,
-     "out|body": 0.31
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.93,
-     "in|body": 0.9,
-     "out|headline": 0.85,
-     "out|body": 0.41
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.31,
+      "out|yes": 0.65,
+      "out|no": 0.09
+     },
+     "entertainment_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.29,
+      "out|yes": 0.75,
+      "out|no": 0.18
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.26,
+      "out|yes": 0.64,
+      "out|no": 0.34
+     }
     },
     "bias": {
-     "sports_fan": 0.8,
-     "entertainment_fan": -0.0,
-     "current_affairs_fan": 0.05
+     "sports_fan": -0.38,
+     "entertainment_fan": 0.05,
+     "current_affairs_fan": -0.12
     }
    },
    "rates_before": {
-    "in|headline": 0.9,
-    "in|body": 0.79,
-    "out|headline": 0.92,
-    "out|body": 0.32,
-    "sports_fan": {
-     "in|headline": 0.96,
-     "in|body": 0.83,
-     "out|headline": 0.85,
-     "out|body": 0.28
+    "pooled": {
+     "in|yes": 0.94,
+     "in|no": 0.27,
+     "out|yes": 0.7,
+     "out|no": 0.36
     },
-    "entertainment_fan": {
-     "in|headline": 0.91,
-     "in|body": 0.76,
-     "out|headline": 0.97,
-     "out|body": 0.27
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.92,
-     "in|body": 0.85,
-     "out|headline": 0.97,
-     "out|body": 0.36
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.97,
+      "in|no": 0.27,
+      "out|yes": 0.7,
+      "out|no": 0.16
+     },
+     "entertainment_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.24,
+      "out|yes": 0.82,
+      "out|no": 0.35
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.21,
+      "out|yes": 0.63,
+      "out|no": 0.55
+     }
     },
     "bias": {
-     "sports_fan": 0.65,
-     "entertainment_fan": 0.15,
-     "current_affairs_fan": 0.15
+     "sports_fan": -0.3,
+     "entertainment_fan": 0.68,
+     "current_affairs_fan": 0.12
     }
    },
-   "guidelines_added": [],
-   "guidelines_dropped": [],
-   "diagnosis": "The current guidelines successfully kept all three personas within the target range of 5 or 6 correct solves. Sports fan scored 6, while both entertainment and current affairs fans scored 5.",
-   "change_summary": "Maintained the current set of guidelines as all personas achieved the target scores.",
-   "next_scores": "sports_fan 4/8, entertainment_fan 3/8, current_affairs_fan 4/8"
+   "guidelines_added": [
+    "Add moderate contextual hints to body-text clues to prevent them from becoming overly obscure while maintaining a balanced difficulty."
+   ],
+   "guidelines_dropped": [
+    "Add stronger obfuscation and remove direct biographical identifiers to entertainment and body-text clues to reduce the entertainment_fan's score."
+   ],
+   "diagnosis": "The entertainment_fan dropped to 3/8 because body-text and entertainment clues were made too obscure, failing to bridge the gap for non-readers. Meanwhile, sports_fan and current_affairs_fan hit the 5/8 target, showing that headline and specific contextual clues worked well.",
+   "change_summary": "Softened the obfuscation guideline for body-text and entertainment clues to help the entertainment_fan recover from the previous round's overly difficult drop.",
+   "next_scores": "sports_fan 4/8, entertainment_fan 4/8, current_affairs_fan 5/8"
   }
  },
  {
   "label": "Round 5",
   "date": "2026-12-19",
   "plan": {
-   "mix_wanted": {
-    "headline:current_affairs": 3,
-    "body:sports": 1,
-    "body:entertainment": 3,
-    "body:current_affairs": 1
+   "grids_compared": 120,
+   "mix": {
+    "body:entertainment": 1,
+    "headline:current_affairs": 1,
+    "body:current_affairs": 2,
+    "headline:sports": 4
    },
-   "mix_mismatch": 1,
+   "test_solved": {
+    "sports_fan": 6,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 7
+   },
    "predicted_solves": {
-    "sports_fan": 5.3,
-    "entertainment_fan": 5.7,
-    "current_affairs_fan": 5.3
+    "sports_fan": 5.0,
+    "entertainment_fan": 5.2,
+    "current_affairs_fan": 5.2
    },
-   "candidates": 30,
-   "available": {
-    "headline:sports": 5,
-    "body:sports": 5,
-    "body:entertainment": 9,
-    "body:current_affairs": 7,
-    "headline:current_affairs": 4
-   }
+   "chance_on_target": {
+    "sports_fan": 0.8,
+    "entertainment_fan": 0.62,
+    "current_affairs_fan": 0.6
+   },
+   "candidates": 34
   },
   "result": {
    "solved": {
     "sports_fan": 4,
-    "entertainment_fan": 3,
-    "current_affairs_fan": 4
+    "entertainment_fan": 4,
+    "current_affairs_fan": 5
    },
    "gave_up": {
     "sports_fan": true,
-    "entertainment_fan": true,
+    "entertainment_fan": false,
     "current_affairs_fan": false
    },
-   "in_target": 0,
-   "distance_from_target": 4
+   "in_target": 1,
+   "distance_from_target": 2.0
   },
   "changes": {
    "round": 5,
    "solve_rates": {
-    "in|headline": 0.9,
-    "in|body": 0.65,
-    "out|headline": 0.86,
-    "out|body": 0.33,
-    "sports_fan": {
-     "in|headline": 0.95,
-     "in|body": 0.8,
-     "out|headline": 0.9,
-     "out|body": 0.29
+    "pooled": {
+     "in|yes": 0.96,
+     "in|no": 0.26,
+     "out|yes": 0.6,
+     "out|no": 0.19
     },
-    "entertainment_fan": {
-     "in|headline": 0.92,
-     "in|body": 0.5,
-     "out|headline": 0.89,
-     "out|body": 0.31
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.95,
-     "in|body": 0.68,
-     "out|headline": 0.86,
-     "out|body": 0.35
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.99,
+      "in|no": 0.26,
+      "out|yes": 0.51,
+      "out|no": 0.09
+     },
+     "entertainment_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.25,
+      "out|yes": 0.67,
+      "out|no": 0.14
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.19,
+      "out|yes": 0.61,
+      "out|no": 0.31
+     }
     },
     "bias": {
-     "sports_fan": 0.15,
-     "entertainment_fan": -1.35,
-     "current_affairs_fan": -0.6
+     "sports_fan": -0.62,
+     "entertainment_fan": -0.25,
+     "current_affairs_fan": -0.18
     }
    },
    "rates_before": {
-    "in|headline": 0.91,
-    "in|body": 0.85,
-    "out|headline": 0.83,
-    "out|body": 0.36,
-    "sports_fan": {
-     "in|headline": 0.96,
-     "in|body": 0.89,
-     "out|headline": 0.85,
-     "out|body": 0.32
+    "pooled": {
+     "in|yes": 0.95,
+     "in|no": 0.31,
+     "out|yes": 0.67,
+     "out|no": 0.22
     },
-    "entertainment_fan": {
-     "in|headline": 0.93,
-     "in|body": 0.86,
-     "out|headline": 0.85,
-     "out|body": 0.31
-    },
-    "current_affairs_fan": {
-     "in|headline": 0.93,
-     "in|body": 0.9,
-     "out|headline": 0.85,
-     "out|body": 0.41
+    "per_persona": {
+     "sports_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.31,
+      "out|yes": 0.65,
+      "out|no": 0.09
+     },
+     "entertainment_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.29,
+      "out|yes": 0.75,
+      "out|no": 0.18
+     },
+     "current_affairs_fan": {
+      "in|yes": 0.98,
+      "in|no": 0.26,
+      "out|yes": 0.64,
+      "out|no": 0.34
+     }
     },
     "bias": {
-     "sports_fan": 0.8,
-     "entertainment_fan": -0.0,
-     "current_affairs_fan": 0.05
+     "sports_fan": -0.38,
+     "entertainment_fan": 0.05,
+     "current_affairs_fan": -0.12
     }
    },
    "guidelines_added": [
-    "Make entertainment and current affairs body-text clues slightly more accessible and direct to help personas reach the target solve rate."
+    "Provide clearer contextual anchors and more recognizable framing for current affairs and body-text clues to reduce excessive give-ups."
    ],
-   "guidelines_dropped": [],
-   "diagnosis": "All three personas struggled this round, falling below the target range with scores of 4, 3, and 4 due to overly obscure body-text clues. While current affairs headline clues (GLASGOW, BURNHAM) and the sports headline/solved clues worked well, body clues like TINASHE, DETOUR, and NEVIS were too difficult for their respective fans to deduce.",
-   "change_summary": "Added a guideline to make entertainment and current affairs body-text clues slightly more accessible to help raise the struggling personas back into the target score range."
+   "guidelines_dropped": [
+    "Add moderate contextual hints to body-text clues to prevent them from becoming overly obscure while maintaining a balanced difficulty."
+   ],
+   "diagnosis": "Sports_fan and entertainment_fan struggled, both scoring 4/8, while current_affairs_fan hit the target with 5/8. Several body and headline clues (like CHARLES, CHIMNEY, and ARTEX) proved too obscure for non-topic readers, causing incorrect guesses or give-ups.",
+   "change_summary": "Refined the body-text clue guideline to add clearer contextual anchors without increasing obscurity, aiming to help struggling personas."
   }
  }
 ]
