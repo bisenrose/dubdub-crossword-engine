@@ -2,66 +2,24 @@
  "puzzle_id": "round-2",
  "news_date": "2026-12-16",
  "grid": [
-  "####ALICE",
-  "###W###O#",
-  "D##A#A#N#",
-  "E##D#R#R#",
-  "R#MESSIAH",
-  "R####E#N#",
-  "I#QUINN##",
-  "C####A###",
-  "KIMMEL###"
+  "##MISSION",
+  "F###U#N##",
+  "L#A#Z#F##",
+  "E#R#U#A#V",
+  "MYSHKIN#I",
+  "I#E#I#T#E",
+  "N#N###I#N",
+  "G#A###N#N",
+  "##L##DOHA"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 5,
-   "answer": "ALICE",
-   "clue": "Character whose Wonderland frames a parade of international circus acts narrated by a soprano.",
-   "topic": "entertainment",
-   "source": {
-    "title": "Off with their heads! On with the roller skates! It\u2019s Alice in Wonderland amped up to 11",
-    "url": "https://www.theguardian.com/stage/2026/dec/16/cirque-alice-review-acrobatic-wonderland-royal-festival-hall-london-circus",
-    "published_date": "2026-12-16"
-   }
-  },
-  {
-   "id": "2D",
-   "direction": "down",
-   "row": 1,
-   "col": 8,
-   "answer": "CONRAN",
-   "clue": "Curator of the Bowes Museum who oversaw its transition to a charitable trust and received an OBE in 1994.",
-   "topic": "entertainment",
-   "source": {
-    "title": "Elizabeth Conran obituary",
-    "url": "https://www.theguardian.com/culture/2026/dec/16/elizabeth-conran-obituary",
-    "published_date": "2026-12-16"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 2,
-   "col": 4,
-   "answer": "WADE",
-   "clue": "The executive director of the Association of National Park Rangers warned that visible firearms in visitor centers could create a chilling effect.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
-    "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
-    "published_date": "2026-12-16"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 3,
-   "col": 1,
-   "answer": "DERRICK",
-   "clue": "The police chief of San Francisco noted that the driver involved had a history of dangerous driving.",
+   "col": 3,
+   "answer": "MISSION",
+   "clue": "A local news outlet in San Francisco published a statement from the family on a Tuesday.",
    "topic": "current_affairs",
    "source": {
     "title": "Family of Olivia Kim Quinn says she had \u2018psychological\u2019 issues and agent who killed her should have \u2018de-escalated\u2019",
@@ -70,26 +28,12 @@
    }
   },
   {
-   "id": "5D",
+   "id": "2D",
    "direction": "down",
-   "row": 3,
-   "col": 6,
-   "answer": "ARSENAL",
-   "clue": "The Italian city trip resulted in a heavy victory for this English side against Inter.",
-   "topic": "sports",
-   "source": {
-    "title": "Chelsea seal top-four spot, City and Arsenal in playoffs, Bayern stun Bar\u00e7a: WCL league phase finale \u2013 as it happened",
-    "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-    "published_date": "2026-12-16"
-   }
-  },
-  {
-   "id": "6A",
-   "direction": "across",
-   "row": 5,
-   "col": 3,
-   "answer": "MESSIAH",
-   "clue": "Handel work brought to London by Japan's original period ensemble after more than 35 years.",
+   "row": 1,
+   "col": 5,
+   "answer": "SUZUKI",
+   "clue": "The founder-director of a celebrated period ensemble helped shape decades of pioneering musical history before his son took over.",
    "topic": "entertainment",
    "source": {
     "title": "Bach Collegium Japan\u2019s exhilarating, dancing Messiah is small but perfectly formed",
@@ -98,16 +42,72 @@
    }
   },
   {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "INFANTINO",
+   "clue": "This person handed over a gold-finished trophy on a stage in Qatar.",
+   "topic": "sports",
+   "source": {
+    "title": "Intercontinental Cup masks real game played by football\u2019s powerbrokers in Doha",
+    "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
+    "published_date": "2026-12-16"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "FLEMING",
+   "clue": "This individual is preparing for his red-ball coaching bow with England.",
+   "topic": "sports",
+   "source": {
+    "title": "Peak South Africa pose daunting test for Fleming\u2019s red-ball coaching bow with England",
+    "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
+    "published_date": "2026-12-16"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "ARSENAL",
+   "clue": "This English club secured a spot in the playoffs alongside Manchester City.",
+   "topic": "sports",
+   "source": {
+    "title": "Chelsea seal top-four spot, City and Arsenal in playoffs, Bayern stun Bar\u00e7a: WCL league phase finale \u2013 as it happened",
+    "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+    "published_date": "2026-12-16"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "VIENNA",
+   "clue": "Manchester City faced this Austrian side in their final league phase match.",
+   "topic": "sports",
+   "source": {
+    "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+    "url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+    "published_date": "2026-12-16"
+   }
+  },
+  {
    "id": "7A",
    "direction": "across",
-   "row": 7,
-   "col": 3,
-   "answer": "QUINN",
-   "clue": "The family of a San Francisco educator fatally shot by an off-duty agent released a statement regarding her psychological challenges.",
-   "topic": "current_affairs",
+   "row": 5,
+   "col": 1,
+   "answer": "MYSHKIN",
+   "clue": "A reader from Southampton questions how social class is computed while discussing accessibility to cultural institutions.",
+   "topic": "entertainment",
    "source": {
-    "title": "Family of Olivia Kim Quinn says she had \u2018psychological\u2019 issues and agent who killed her should have \u2018de-escalated\u2019",
-    "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+    "title": "Free museum entry is a public good for all",
+    "url": "https://www.theguardian.com/culture/2026/dec/16/free-museum-entry-is-a-public-good-for-all",
     "published_date": "2026-12-16"
    }
   },
@@ -115,13 +115,13 @@
    "id": "8A",
    "direction": "across",
    "row": 9,
-   "col": 1,
-   "answer": "KIMMEL",
-   "clue": "Late-night host who joked that Donald Trump and Xi Jinping look like the last two guys picked for dodgeball.",
-   "topic": "entertainment",
+   "col": 6,
+   "answer": "DOHA",
+   "clue": "The Intercontinental Cup was staged in this city's outer reaches.",
+   "topic": "sports",
    "source": {
-    "title": "Jimmy Kimmel on Trump and Xi Jinping: \u2018The last two guys picked for the dodgeball team\u2019",
-    "url": "https://www.theguardian.com/culture/2026/dec/16/jimmy-kimmel-trump-g20-xi-jinping",
+    "title": "Intercontinental Cup masks real game played by football\u2019s powerbrokers in Doha",
+    "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
     "published_date": "2026-12-16"
    }
   }
@@ -131,74 +131,74 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "CONRAN"
+     "word": "3D",
+     "guess": "GIANNINFANTINO"
     },
     {
-     "word": "8A",
-     "guess": "KIMMEL"
-    },
-    {
-     "word": "6A",
-     "guess": "MESSIAH"
+     "word": "4D",
+     "guess": "FLEMING"
     },
     {
      "word": "5D",
      "guess": "ARSENAL"
     },
     {
-     "word": "1A",
-     "guess": "ALICE"
+     "word": "6D",
+     "guess": "VIENNA"
+    },
+    {
+     "word": "8A",
+     "guess": "DOHA"
     },
     {
      "word": "7A",
-     "guess": "QUINN"
+     "guess": "MUSEUMS"
     },
     {
-     "word": "3D",
-     "guess": "ARMS"
+     "word": "2D",
+     "guess": "CONRAN"
     },
     {
-     "word": "4D",
+     "word": "1A",
      "guess": ""
     }
    ],
-   "gave_up": false,
-   "words_solved": 6
+   "gave_up": true,
+   "words_solved": 4
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "1A",
-     "guess": "ALICE"
-    },
-    {
      "word": "2D",
-     "guess": "CONRAN"
+     "guess": "SUZUKI"
     },
     {
-     "word": "6A",
-     "guess": "MESSIAH"
+     "word": "4D",
+     "guess": "FLEMING"
     },
     {
      "word": "8A",
-     "guess": "KIMMEL"
-    },
-    {
-     "word": "7A",
-     "guess": "QUINN"
+     "guess": "DOHA"
     },
     {
      "word": "3D",
-     "guess": "PARK"
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "6D",
+     "guess": "VIENNA"
+    },
+    {
+     "word": "7A",
+     "guess": "HOPKIN"
     },
     {
      "word": "5D",
      "guess": "ARSENAL"
     },
     {
-     "word": "4D",
+     "word": "1A",
      "guess": ""
     }
    ],
@@ -209,40 +209,40 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "3D",
-     "guess": "PARK"
+     "word": "1A",
+     "guess": "MISSION"
     },
     {
-     "word": "8A",
-     "guess": "KIMMEL"
+     "word": "4D",
+     "guess": "FLEMING"
     },
     {
-     "word": "7A",
-     "guess": "QUINN"
+     "word": "6D",
+     "guess": "VIENNA"
     },
     {
      "word": "5D",
      "guess": "ARSENAL"
     },
     {
-     "word": "6A",
-     "guess": "MESSIAH"
-    },
-    {
-     "word": "4D",
-     "guess": "SCOTTIE"
+     "word": "8A",
+     "guess": "DOHA"
     },
     {
      "word": "2D",
-     "guess": "CONRAN"
+     "guess": "SUZUKI"
     },
     {
-     "word": "1A",
-     "guess": "ALICE"
+     "word": "3D",
+     "guess": "INFANTINO"
+    },
+    {
+     "word": "7A",
+     "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 6
+   "words_solved": 7
   }
  ]
 }

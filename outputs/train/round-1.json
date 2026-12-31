@@ -2,28 +2,28 @@
  "puzzle_id": "round-1",
  "news_date": "2026-12-15",
  "grid": [
-  "###MASSIE",
-  "#M##C####",
-  "PENTAGON#",
-  "#D##S####",
-  "#I###SELF",
-  "#C###M###",
-  "RAMBLINGS",
-  "#R###T###",
-  "#E##SHARD"
+  "##G#H####",
+  "#ZARAGOZA",
+  "F#M#Z####",
+  "A#B#L####",
+  "L#I#E#T#A",
+  "C#T#W#R#S",
+  "O##LOWELL",
+  "N###O#E#E",
+  "SHARD#S#F"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
+   "id": "1D",
+   "direction": "down",
    "row": 1,
-   "col": 4,
-   "answer": "MASSIE",
-   "clue": "A representative from Kentucky who joined colleagues in refusing the House speaker's entreaties to advance a procedural defense rule.",
-   "topic": "current_affairs",
+   "col": 3,
+   "answer": "GAMBIT",
+   "clue": "Channing Tatum plays this mutant character, rolling out a ridiculous Cajun accent.",
+   "topic": "entertainment",
    "source": {
-    "title": "House fails to pass $1.14tn defense bill after group of Republicans refuses to sign on",
-    "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+    "title": "Avengers: Doomsday review \u2013 collapse of the multiverse as Marvel hits the skids",
+    "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
     "published_date": "2026-12-15"
    }
   },
@@ -32,64 +32,8 @@
    "direction": "down",
    "row": 1,
    "col": 5,
-   "answer": "ACAS",
-   "clue": "An organization where London Underground management held talks with a transport union before industrial action was suspended.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "London tube drivers\u2019 strike called off after last-minute talks",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
-    "published_date": "2026-12-15"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 2,
-   "col": 2,
-   "answer": "MEDICARE",
-   "clue": "This government healthcare program will not cover a new cancer-screening test before the year 2029.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
-    "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
-    "published_date": "2026-12-15"
-   }
-  },
-  {
-   "id": "4A",
-   "direction": "across",
-   "row": 3,
-   "col": 1,
-   "answer": "PENTAGON",
-   "clue": "An official inspector general from this military headquarters stated the cost of the ongoing conflict had reached nearly $47bn by the end of September.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "House fails to pass $1.14tn defense bill after group of Republicans refuses to sign on",
-    "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-    "published_date": "2026-12-15"
-   }
-  },
-  {
-   "id": "5A",
-   "direction": "across",
-   "row": 5,
-   "col": 6,
-   "answer": "SELF",
-   "clue": "A 17-year-old rising talent secured a debut victory at Ally Pally despite comparisons to a previous young star.",
-   "topic": "sports",
-   "source": {
-    "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
-    "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
-    "published_date": "2026-12-15"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 5,
-   "col": 6,
-   "answer": "SMITH",
-   "clue": "This player is set to take over the leadership responsibilities for the upcoming Test match in Adelaide.",
+   "answer": "HAZLEWOOD",
+   "clue": "This fast bowler was ruled out of the Adelaide Test due to lower back soreness.",
    "topic": "sports",
    "source": {
     "title": "Hazlewood joins Cummins on sidelines for Adelaide Test with Steve Smith to assume Australia captaincy",
@@ -98,26 +42,82 @@
    }
   },
   {
-   "id": "6A",
+   "id": "3A",
    "direction": "across",
-   "row": 7,
+   "row": 2,
+   "col": 2,
+   "answer": "ZARAGOZA",
+   "clue": "This third-division Spanish club had its fans attack an opposing team's bus with bottles.",
+   "topic": "sports",
+   "source": {
+    "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
+    "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
+    "published_date": "2026-12-15"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
    "col": 1,
-   "answer": "RAMBLINGS",
-   "clue": "The long-running BBC show featuring walks and conversations that Clare Balding will be stepping down from.",
+   "answer": "FALCONS",
+   "clue": "This franchise suffered a 27-13 defeat on Sunday against the Cleveland Browns.",
+   "topic": "sports",
+   "source": {
+    "title": "Deion Sanders says critics tried to paint son Shedeur as a \u2018dumb Negro\u2019 before NFL draft",
+    "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+    "published_date": "2026-12-15"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "answer": "TREES",
+   "clue": "Rebecca Solnit noted that making something about these living things felt right as a refuge for the moment.",
    "topic": "entertainment",
    "source": {
-    "title": "Radio 4 names Clare Balding as new host of Desert Island Discs",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs",
+    "title": "Trees: In Six Parts review \u2013 Caroline Shaw\u2019s striking soundtrack surges, circles and entwines Sam Green\u2019s documentary",
+    "url": "https://www.theguardian.com/music/2026/dec/15/trees-in-six-parts-review-caroline-shaw-barbican-sam-green",
+    "published_date": "2026-12-15"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "ASLEF",
+   "clue": "Unlike another union that raised objections, the majority of drivers represented by this group welcomed the proposed four-day work week.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "London tube drivers\u2019 strike called off after last-minute talks",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
     "published_date": "2026-12-15"
    }
   },
   {
    "id": "7A",
    "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "LOWELL",
+   "clue": "Olivia Kim Quinn worked as a paraeducator at this school located in California.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "San Francisco police release video of educator shot dead by off-duty CBP officer",
+    "url": "https://www.theguardian.com/us-news/2026/dec/15/san-francisco-cbp-shooting-educator-killed",
+    "published_date": "2026-12-15"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
    "row": 9,
-   "col": 5,
+   "col": 1,
    "answer": "SHARD",
-   "clue": "This famous skyscraper was scaled by Adam Lockwood under the cover of darkness in 2022.",
+   "clue": "In 2022, Adam Lockwood scaled this particular landmark under cover of darkness.",
    "topic": "entertainment",
    "source": {
     "title": "Skyclimber: Scaling the Eiffel Tower review \u2013 you will be clutching your sofa for dear life",
@@ -131,114 +131,118 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "5A",
-     "guess": "SELF"
+     "word": "2D",
+     "guess": "HAZLEWOOD"
     },
     {
-     "word": "1A",
-     "guess": "SMITH"
+     "word": "3A",
+     "guess": "ZARAGOZA"
     },
     {
-     "word": "5D",
-     "guess": "SMITH"
+     "word": "4D",
+     "guess": "FALCONS"
+    },
+    {
+     "word": "8A",
+     "guess": "SHARD"
     },
     {
      "word": "7A",
-     "guess": "EIFFEL"
-    },
-    {
-     "word": "2D",
-     "guess": "ASLE"
-    },
-    {
-     "word": "6A",
-     "guess": "RAMBLINGS"
-    },
-    {
-     "word": "3D",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "1D",
+     "guess": "GAMBIT"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 3
+   "words_solved": 5
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "6A",
-     "guess": "RAMBLINGS"
-    },
-    {
-     "word": "5D",
-     "guess": "SMITH"
-    },
-    {
-     "word": "7A",
+     "word": "8A",
      "guess": "SHARD"
     },
     {
      "word": "2D",
-     "guess": "ASLE"
+     "guess": "HAZLEWOOD"
     },
     {
-     "word": "5A",
-     "guess": "HUNT"
+     "word": "5D",
+     "guess": "TREES"
     },
     {
-     "word": "1A",
+     "word": "3A",
+     "guess": "ZARAGOZA"
+    },
+    {
+     "word": "1D",
+     "guess": "GAMBIT"
+    },
+    {
+     "word": "4D",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
      "guess": ""
     }
    ],
-   "gave_up": true,
-   "words_solved": 3
+   "gave_up": false,
+   "words_solved": 5
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1A",
-     "guess": "MASSIE"
-    },
-    {
      "word": "2D",
-     "guess": "ACAS"
+     "guess": "HAZLEWOOD"
     },
     {
-     "word": "3D",
-     "guess": "MEDICARE"
+     "word": "3A",
+     "guess": "ZARAGOZA"
     },
     {
-     "word": "5D",
-     "guess": "SMITH"
-    },
-    {
-     "word": "5A",
-     "guess": "SEAR"
-    },
-    {
-     "word": "6A",
-     "guess": "RAMBLINGS"
+     "word": "6D",
+     "guess": "ASLEF"
     },
     {
      "word": "7A",
-     "guess": "SHARD"
+     "guess": "LOWELL"
     },
     {
-     "word": "4A",
-     "guess": "PENTAGON"
+     "word": "8A",
+     "guess": "EIFFEL"
+    },
+    {
+     "word": "5D",
+     "guess": "TREES"
+    },
+    {
+     "word": "1D",
+     "guess": "GAMBIT"
+    },
+    {
+     "word": "4D",
+     "guess": "BRONCOS"
     }
    ],
    "gave_up": false,
-   "words_solved": 7
+   "words_solved": 6
   }
  ]
 }

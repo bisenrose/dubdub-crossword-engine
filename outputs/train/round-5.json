@@ -2,66 +2,38 @@
  "puzzle_id": "round-5",
  "news_date": "2026-12-19",
  "grid": [
-  "#ARTEX###",
-  "#R####A##",
-  "STRICTLY#",
-  "#E####L##",
-  "#T##G#E#E",
-  "BAFTA#N#M",
-  "####K###E",
-  "####P###R",
-  "##WOODLEY"
+  "##TINASHE",
+  "######T##",
+  "#D#S#FROG",
+  "#E#O##I#L",
+  "#T#L##C#A",
+  "#O#A##T#S",
+  "BURNHAM#G",
+  "#R#K##A#O",
+  "##NEVIS#W"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 2,
-   "answer": "ARTEX",
-   "clue": "Autonomous AI hacking tool that carries out tasks without human intervention and leaves cybersecurity firms maxed out.",
-   "topic": "current_affairs",
+   "col": 3,
+   "answer": "TINASHE",
+   "clue": "Pop star who rebuilt her career in an idiosyncratic way to release her album Popstar.",
+   "topic": "entertainment",
    "source": {
-    "title": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
-    "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-    "published_date": "2026-12-19"
-   }
-  },
-  {
-   "id": "1D",
-   "direction": "down",
-   "row": 1,
-   "col": 2,
-   "answer": "ARTETA",
-   "clue": "This Arsenal milestone manager marks his seventh anniversary in charge with a morning writing ritual near his chiminea.",
-   "topic": "sports",
-   "source": {
-    "title": "\u2018I am very grateful\u2019: no seven-year itch for Arsenal\u2019s milestone man Mikel Arteta",
-    "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+    "title": "Rawness, extremes and pop stars going for broke: 2026\u2019s most thrilling music existed far from the sluggish, broken charts",
+    "url": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
     "published_date": "2026-12-19"
    }
   },
   {
    "id": "2D",
    "direction": "down",
-   "row": 2,
+   "row": 1,
    "col": 7,
-   "answer": "ALLEN",
-   "clue": "This scientist examined tree rings in the Tasmanian wilderness to help reconstruct two millennia of summer temperatures.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-    "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-    "published_date": "2026-12-19"
-   }
-  },
-  {
-   "id": "3A",
-   "direction": "across",
-   "row": 3,
-   "col": 1,
-   "answer": "STRICTLY",
-   "clue": "This reality dance competition celebrated its dramatic final and looked ahead to its Christmas Special in the article's opening headline.",
+   "answer": "STRICTMAS",
+   "clue": "Holiday greeting used by the author ahead of a festive show.",
    "topic": "entertainment",
    "source": {
     "title": "Strictly Come Dancing: winners crowned in high-scoring final \u2013 as it happened",
@@ -70,58 +42,86 @@
    }
   },
   {
-   "id": "4D",
+   "id": "3D",
    "direction": "down",
-   "row": 5,
-   "col": 5,
-   "answer": "GAKPO",
-   "clue": "This Netherlands international struck twice at Anfield to seal a victory for Andoni Iraola\u2019s side against Spurs.",
-   "topic": "sports",
-   "source": {
-    "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-    "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-    "published_date": "2026-12-19"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 5,
-   "col": 9,
-   "answer": "EMERY",
-   "clue": "The current Arsenal manager took over the reins at the club back in December 2019 following this previous Spanish boss.",
-   "topic": "sports",
-   "source": {
-    "title": "\u2018I am very grateful\u2019: no seven-year itch for Arsenal\u2019s milestone man Mikel Arteta",
-    "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
-    "published_date": "2026-12-19"
-   }
-  },
-  {
-   "id": "6A",
-   "direction": "across",
-   "row": 6,
-   "col": 1,
-   "answer": "BAFTA",
-   "clue": "A prestigious British film and television award won by the sitcom 'Black Ops', which also featured Hammed Animashaun.",
+   "row": 3,
+   "col": 2,
+   "answer": "DETOUR",
+   "clue": "Album co-produced by the leftfield electronic duo Frost Children.",
    "topic": "entertainment",
    "source": {
-    "title": "\u2018Oi, wizard!\u2019 Nigerian Wicked made SNL UK\u2019s Hammed Animashaun a superstar \u2013 and now he\u2019s a troll",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+    "title": "Rawness, extremes and pop stars going for broke: 2026\u2019s most thrilling music existed far from the sluggish, broken charts",
+    "url": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "SOLANKE",
+   "clue": "The Spurs forward squandered two clear chances against his former club.",
+   "topic": "sports",
+   "source": {
+    "title": "Unhappy De Zerbi says Spurs denied \u2018clear penalty\u2019 in defeat at Liverpool",
+    "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "answer": "FROG",
+   "clue": "A witness reported that the ride accident involving multiple injuries appeared to happen on a spinning attraction called Jumpin'.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "GLASGOW",
+   "clue": "An indoor festive fairground event in this Scottish city will remain shut for the winter following a serious ride accident.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
     "published_date": "2026-12-19"
    }
   },
   {
    "id": "7A",
    "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "BURNHAM",
+   "clue": "Andy demanded that unauthorised government briefings directed against the palace cease immediately.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Burnham demands anonymous briefings against King Charles \u2018stop immediately\u2019",
+    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+    "published_date": "2026-12-19"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
    "row": 9,
    "col": 3,
-   "answer": "WOODLEY",
-   "clue": "One half of an Australian comedy duo who joked about transitioning from space and whale shows to running a farm.",
-   "topic": "entertainment",
+   "answer": "NEVIS",
+   "clue": "A crypto mogul's contentious plan to build a private luxury enclave has sparked local outrage on this Caribbean island.",
+   "topic": "current_affairs",
    "source": {
-    "title": "Lano and Woodley: \u2018Jason Sudeikis thought that I was a complete idiot\u2019",
-    "url": "https://www.theguardian.com/stage/2026/dec/20/lano-and-woodley-jason-sudeikis-thought-that-i-was-a-complete-idiot",
+    "title": "\u2018An act of war\u2019: why a crypto mogul\u2019s plan for a private Caribbean enclave is causing outrage",
+    "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
     "published_date": "2026-12-19"
    }
   }
@@ -131,118 +131,114 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "ARTETA"
-    },
-    {
      "word": "4D",
-     "guess": "GAKPO"
+     "guess": "SOLANKE"
     },
     {
-     "word": "3A",
-     "guess": "STRICTLY"
+     "word": "7A",
+     "guess": "BURNHAM"
     },
     {
-     "word": "5D",
-     "guess": "EMERY"
+     "word": "6D",
+     "guess": "GLASGOW"
     },
     {
-     "word": "6A",
-     "guess": "BAFTA"
+     "word": "5A",
+     "guess": "FROG"
     },
     {
-     "word": "1A",
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
      "guess": ""
     },
     {
      "word": "2D",
      "guess": ""
-    },
-    {
-     "word": "7A",
-     "guess": "WOODLEY"
     }
    ],
-   "gave_up": false,
-   "words_solved": 6
+   "gave_up": true,
+   "words_solved": 4
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "3A",
-     "guess": "STRICTLY"
-    },
-    {
-     "word": "6A",
-     "guess": "BAFTA"
-    },
-    {
-     "word": "1D",
-     "guess": "ARTETA"
-    },
-    {
-     "word": "4D",
-     "guess": "GAKPO"
-    },
-    {
      "word": "7A",
-     "guess": "WOODLEY"
+     "guess": "BURNHAM"
     },
     {
-     "word": "5D",
-     "guess": "EMERY"
-    },
-    {
-     "word": "1A",
-     "guess": "AGENT"
+     "word": "6D",
+     "guess": "GLASGOW"
     },
     {
      "word": "2D",
+     "guess": "MERRYSTRICTMAS"
+    },
+    {
+     "word": "5A",
+     "guess": "FROG"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
      "guess": ""
     }
    ],
-   "gave_up": false,
-   "words_solved": 6
+   "gave_up": true,
+   "words_solved": 3
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1A",
-     "guess": "ARTEX"
-    },
-    {
-     "word": "2D",
-     "guess": "ALLEN"
-    },
-    {
-     "word": "4D",
-     "guess": "GAKPO"
-    },
-    {
-     "word": "3A",
-     "guess": "STRICTLY"
-    },
-    {
-     "word": "1D",
-     "guess": "ARTETA"
-    },
-    {
-     "word": "5D",
-     "guess": "EMERY"
-    },
-    {
-     "word": "6A",
-     "guess": "BAFTA"
+     "word": "6D",
+     "guess": "GLASGOW"
     },
     {
      "word": "7A",
-     "guess": "WOODLEY"
+     "guess": "BURNHAM"
+    },
+    {
+     "word": "8A",
+     "guess": "NEVIS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "BAHHUMBUGS"
+    },
+    {
+     "word": "4D",
+     "guess": "SOLANKE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 8
+   "words_solved": 4
   }
  ]
 }

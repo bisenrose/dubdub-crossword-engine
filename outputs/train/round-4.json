@@ -2,42 +2,56 @@
  "puzzle_id": "round-4",
  "news_date": "2026-12-18",
  "grid": [
-  "###R#####",
-  "##BAKER##",
-  "L##S###G#",
-  "A##H###A#",
-  "SHIFT#ABU",
-  "T##O#Y#B#",
-  "#PORTUGAL",
-  "###D#J#R#",
-  "#####A#D#"
+  "##BELGIUM",
+  "####U####",
+  "BRENTFORD",
+  "I#L#N####",
+  "L#T#I#B##",
+  "B#O#CMAT#",
+  "A#N#K#K##",
+  "O#####E##",
+  "####SHREW"
  ],
  "words": [
   {
-   "id": "1D",
-   "direction": "down",
+   "id": "1A",
+   "direction": "across",
    "row": 1,
-   "col": 4,
-   "answer": "RASHFORD",
-   "clue": "Manchester United forward who was confirmed by Mauricio Pochettino to have broken no rules by visiting a London nightclub after a 2-1 loss.",
+   "col": 3,
+   "answer": "BELGIUM",
+   "clue": "This national side spent years at the very top of the global rankings under their former Spanish coach.",
    "topic": "sports",
    "source": {
-    "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-    "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+    "title": "Roberto Mart\u00ednez is polite, pleasant and an uninspiring choice to lead the USMNT",
+    "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
     "published_date": "2026-12-18"
    }
   },
   {
-   "id": "2A",
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "LUTNICK",
+   "clue": "Commerce secretary whose testimony before the Senate banking committee drew sharp criticism.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "And the award for passing the buck goes to \u2026 Howard Lutnick\u2019s Nvidia testimony",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "3A",
    "direction": "across",
-   "row": 2,
-   "col": 3,
-   "answer": "BAKER",
-   "clue": "Young 23-year-old English bowler who took three wickets against South Africa days after landing a \u00a32m IPL deal with Delhi Capitals.",
+   "row": 3,
+   "col": 1,
+   "answer": "BRENTFORD",
+   "clue": "This Premier League team hosts Newcastle at the Gtech Community Stadium with Tom Bramall officiating the Saturday fixture.",
    "topic": "sports",
    "source": {
-    "title": "South Africa admit they were \u2018well and truly outplayed\u2019 by Baker and England",
-    "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+    "title": "Premier League team news: predicted lineups for the weekend action",
+    "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
     "published_date": "2026-12-18"
    }
   },
@@ -46,50 +60,8 @@
    "direction": "down",
    "row": 3,
    "col": 1,
-   "answer": "LAST",
-   "clue": "Music listening data tracking service used by a Guardian critic to tally 709 albums heard in a single year.",
-   "topic": "entertainment",
-   "source": {
-    "title": "\u2018My favourite didn\u2019t make the list!\u2019 Our music experts on the Guardian\u2019s 50 best albums of 2026 \u2013 as it happened",
-    "url": "https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions",
-    "published_date": "2026-12-18"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 3,
-   "col": 8,
-   "answer": "GABBARD",
-   "clue": "Former director of national intelligence who praised Congress for overriding a presidential veto on Epstein files.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "\u2018Embarrassingly dumb\u2019: Republicans rebuke Trump veto of Epstein files bill",
-    "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
-    "published_date": "2026-12-18"
-   }
-  },
-  {
-   "id": "5A",
-   "direction": "across",
-   "row": 5,
-   "col": 1,
-   "answer": "SHIFT",
-   "clue": "Unit of work duration for immigrant detainees who sued a private prison operator over wages as low as $3.",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-    "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
-    "published_date": "2026-12-18"
-   }
-  },
-  {
-   "id": "6A",
-   "direction": "across",
-   "row": 5,
-   "col": 7,
-   "answer": "ABU",
-   "clue": "Middle Eastern emirate where a major new museum outpost was opened after 20 years of planning.",
+   "answer": "BILBAO",
+   "clue": "Early international expansion site for the Guggenheim museum in Spain.",
    "topic": "entertainment",
    "source": {
     "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
@@ -98,30 +70,58 @@
    }
   },
   {
-   "id": "7D",
+   "id": "4D",
    "direction": "down",
-   "row": 6,
-   "col": 6,
-   "answer": "YUJA",
-   "clue": "Virtuoso pianist whose performance of a Bart\u00f3k concerto at Barbican Hall left the audience completely transfixed.",
+   "row": 3,
+   "col": 3,
+   "answer": "ELTON",
+   "clue": "Veteran recording artist who broke records with a very long path to the UK number one spot.",
    "topic": "entertainment",
    "source": {
-    "title": "LSO/Gimeno/Wang review \u2013 Yuja Wang\u2019s virtuosity seems plugged into the mains",
-    "url": "https://www.theguardian.com/music/2026/dec/18/yuja-wang-gustavo-gimeno-lso-barbican-review",
+    "title": "Elton John breaks Kate Bush\u2019s record for longest path to UK No 1 with Step Into Christmas",
+    "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
     "published_date": "2026-12-18"
    }
   },
   {
-   "id": "8A",
-   "direction": "across",
-   "row": 7,
-   "col": 2,
-   "answer": "PORTUGAL",
-   "clue": "Gifted national squad managed by Roberto Mart\u00ednez where he faced criticism for his refusal to bench Cristiano Ronaldo.",
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "answer": "BAKER",
+   "clue": "Sonny delivered a destructive bowling performance just days after securing a massive IPL payday.",
    "topic": "sports",
    "source": {
-    "title": "Roberto Mart\u00ednez is polite, pleasant and an uninspiring choice to lead the USMNT",
-    "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+    "title": "South Africa admit they were \u2018well and truly outplayed\u2019 by Baker and England",
+    "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "CMAT",
+   "clue": "Collaborator who reworked a festive hit with Elton John for Amazon Music.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Elton John breaks Kate Bush\u2019s record for longest path to UK No 1 with Step Into Christmas",
+    "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "answer": "SHREW",
+   "clue": "Tiny mammal representing the first new US land mammal discovery in decades.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Scientists discover first new land mammal in the US for 88 years",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
     "published_date": "2026-12-18"
    }
   }
@@ -131,118 +131,118 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "2A",
+     "word": "5D",
      "guess": "BAKER"
     },
     {
-     "word": "1D",
-     "guess": "RASHFORD"
+     "word": "3A",
+     "guess": "BRENTFORD"
     },
     {
-     "word": "6A",
-     "guess": "ABU"
+     "word": "1A",
+     "guess": "BELGIUM"
     },
     {
-     "word": "8A",
-     "guess": "PORTUGAL"
-    },
-    {
-     "word": "7D",
-     "guess": "YUJA"
+     "word": "2D",
+     "guess": "LUTNICK"
     },
     {
      "word": "3D",
-     "guess": "LAST"
-    },
-    {
-     "word": "5A",
-     "guess": "SHIFT"
+     "guess": "BILBAO"
     },
     {
      "word": "4D",
-     "guess": ""
-    }
-   ],
-   "gave_up": false,
-   "words_solved": 7
-  },
-  {
-   "persona": "entertainment_fan",
-   "attempts": [
+     "guess": "ELTON"
+    },
     {
      "word": "6A",
-     "guess": "ABU"
-    },
-    {
-     "word": "7D",
-     "guess": "YUJA"
-    },
-    {
-     "word": "1D",
-     "guess": "RASHFORD"
-    },
-    {
-     "word": "3D",
      "guess": ""
     },
     {
-     "word": "2A",
-     "guess": "BAKER"
-    },
-    {
-     "word": "4D",
-     "guess": "TULSI"
-    },
-    {
-     "word": "5A",
-     "guess": "SHIFT"
-    },
-    {
-     "word": "8A",
-     "guess": "PORTUGAL"
+     "word": "7A",
+     "guess": ""
     }
    ],
    "gave_up": false,
    "words_solved": 6
   },
   {
-   "persona": "current_affairs_fan",
+   "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "5A",
-     "guess": "SHIFT"
+     "word": "3D",
+     "guess": "BILBAO"
     },
     {
      "word": "6A",
-     "guess": "ABU"
-    },
-    {
-     "word": "1D",
-     "guess": "RASHFORD"
+     "guess": "CMAT"
     },
     {
      "word": "4D",
-     "guess": "GABBARD"
+     "guess": "ELTON"
     },
     {
-     "word": "7D",
-     "guess": "WANG"
+     "word": "2D",
+     "guess": "LUTNICK"
     },
     {
-     "word": "2A",
-     "guess": "BAKER"
+     "word": "7A",
+     "guess": ""
     },
     {
-     "word": "3D",
-     "guess": "LAST"
+     "word": "3A",
+     "guess": "BRENTFORD"
     },
     {
-     "word": "8A",
-     "guess": "PORTUGAL"
+     "word": "1A",
+     "guess": "SPAIN"
+    },
+    {
+     "word": "5D",
+     "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 7
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "LUTNICK"
+    },
+    {
+     "word": "7A",
+     "guess": "SHREW"
+    },
+    {
+     "word": "4D",
+     "guess": "ELTON"
+    },
+    {
+     "word": "3D",
+     "guess": "BILBAO"
+    },
+    {
+     "word": "6A",
+     "guess": "CHLO"
+    },
+    {
+     "word": "3A",
+     "guess": "BRENTFORD"
+    },
+    {
+     "word": "1A",
+     "guess": "SPAIN"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
   }
  ]
 }

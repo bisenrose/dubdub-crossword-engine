@@ -2,42 +2,42 @@
  "puzzle_id": "round-3",
  "news_date": "2026-12-17",
  "grid": [
-  "#####G###",
-  "####TRIBE",
-  "B#M##A###",
-  "U#E##M#A#",
-  "R#D##MOSS",
-  "N#S##Y#G#",
-  "HEARTS#A#",
-  "A#F####R#",
-  "M#EPSTEIN"
+  "#HEARTS##",
+  "###R#####",
+  "B##T###E#",
+  "U##E###V#",
+  "R##TRIBE#",
+  "NUSA###R#",
+  "H######T#",
+  "A#####COD",
+  "MOYES##N#"
  ],
  "words": [
   {
-   "id": "1D",
-   "direction": "down",
+   "id": "1A",
+   "direction": "across",
    "row": 1,
-   "col": 6,
-   "answer": "GRAMMYS",
-   "clue": "Event where Billie Eilish accepted her award for song of the year and spoke out about stolen land.",
-   "topic": "entertainment",
+   "col": 2,
+   "answer": "HEARTS",
+   "clue": "This Scottish side qualified for the playoffs with a victory in Cyprus after hanging on for results elsewhere.",
+   "topic": "sports",
    "source": {
-    "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
-    "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+    "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale \u2013 as it happened",
+    "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
     "published_date": "2026-12-17"
    }
   },
   {
-   "id": "2A",
-   "direction": "across",
-   "row": 2,
-   "col": 5,
-   "answer": "TRIBE",
-   "clue": "England debutant who enjoyed an unflustered 56 against South Africa in Johannesburg.",
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "ARTETA",
+   "clue": "This manager would like to add another attacker to his squad as his club attempts to win back-to-back league titles.",
    "topic": "sports",
    "source": {
-    "title": "Asa Tribe \u2018enjoying every minute\u2019 of remarkable England debut in South Africa",
-    "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
+    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+    "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
     "published_date": "2026-12-17"
    }
   },
@@ -47,7 +47,7 @@
    "row": 3,
    "col": 1,
    "answer": "BURNHAM",
-   "clue": "Political figure who outlined a 10-year plan offering higher welfare benefits for people who have paid into the system.",
+   "clue": "The political figure who proposed a 10-year strategy to restructure the UK welfare system with tiered payments.",
    "topic": "current_affairs",
    "source": {
     "title": "Higher benefits for people who have paid into system under Burnham\u2019s plan",
@@ -59,55 +59,55 @@
    "id": "4D",
    "direction": "down",
    "row": 3,
-   "col": 3,
-   "answer": "MEDSAFE",
-   "clue": "New Zealand medical regulatory body that issued warnings about untested black-market peptides.",
-   "topic": "current_affairs",
+   "col": 8,
+   "answer": "EVERTON",
+   "clue": "This Premier League club secured their spot in the Carabao Cup semi-finals after overcoming Fleetwood.",
+   "topic": "sports",
    "source": {
-    "title": "\u2018If anything happens, it\u2019s my own fault\u2019: inside New Zealand\u2019s blackmarket boom in injectable peptides",
-    "url": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au",
+    "title": "Everton to play Man City in semi-finals after ending Fleetwood\u2019s Carabao Cup dream \u2013 as it happened",
+    "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
     "published_date": "2026-12-17"
    }
   },
   {
-   "id": "5D",
-   "direction": "down",
-   "row": 4,
-   "col": 8,
-   "answer": "ASGARI",
-   "clue": "Author of the debut story collection featuring characters seeking intimacy while protecting the narratives that keep them remote.",
-   "topic": "entertainment",
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "answer": "TRIBE",
+   "clue": "This debutant enjoyed every minute of his remarkable international outing despite taking a 90mph blow to the body.",
+   "topic": "sports",
    "source": {
-    "title": "Afraid of the Dark by Hossein Asgari review \u2013 searching for intimacy in a world of disconnection",
-    "url": "https://www.theguardian.com/books/2026/dec/18/afraid-of-the-dark-by-hossein-asgari-review",
+    "title": "Asa Tribe \u2018enjoying every minute\u2019 of remarkable England debut in South Africa",
+    "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
     "published_date": "2026-12-17"
    }
   },
   {
    "id": "6A",
    "direction": "across",
-   "row": 5,
-   "col": 6,
-   "answer": "MOSS",
-   "clue": "Author of the seasonal novella titled The Winter Guest about reckless confessions on Christmas Eve.",
-   "topic": "entertainment",
+   "row": 6,
+   "col": 1,
+   "answer": "NUSA",
+   "clue": "This winger's German club made it clear he will not be leaving during the January transfer window despite Premier League interest.",
+   "topic": "sports",
    "source": {
-    "title": "The Winter Guest by Sarah Moss audiobook review \u2013 a festive tale of reckless confessions",
-    "url": "https://www.theguardian.com/books/2026/dec/17/the-winter-guest-by-sarah-moss-audiobook-review-a-festive-tale-of-reckless-confessions",
+    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+    "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
     "published_date": "2026-12-17"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 7,
-   "col": 1,
-   "answer": "HEARTS",
-   "clue": "Scottish club that advanced to the knockout stage of a European competition following a victory over Pafos.",
+   "row": 8,
+   "col": 7,
+   "answer": "COD",
+   "clue": "Fans of this particular military-themed nickname experienced a cup heroics disappointment against Premier League opposition.",
    "topic": "sports",
    "source": {
-    "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale \u2013 as it happened",
-    "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
+    "title": "Barry at the double as dominant Everton end Fleetwood\u2019s Carabao Cup adventure",
+    "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
     "published_date": "2026-12-17"
    }
   },
@@ -115,13 +115,13 @@
    "id": "8A",
    "direction": "across",
    "row": 9,
-   "col": 3,
-   "answer": "EPSTEIN",
-   "clue": "Individual linked to a controversial vetoed bill regarding records on sex trafficking of minors.",
-   "topic": "current_affairs",
+   "col": 1,
+   "answer": "MOYES",
+   "clue": "This manager was forced to watch from the directors' box due to a suspension rather than being in the dugout.",
+   "topic": "sports",
    "source": {
-    "title": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
-    "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+    "title": "Barry at the double as dominant Everton end Fleetwood\u2019s Carabao Cup adventure",
+    "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
     "published_date": "2026-12-17"
    }
   }
@@ -131,36 +131,36 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "2A",
+     "word": "7A",
+     "guess": "COD"
+    },
+    {
+     "word": "5A",
      "guess": "TRIBE"
     },
     {
-     "word": "7A",
+     "word": "6A",
+     "guess": "NUSA"
+    },
+    {
+     "word": "4D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "1A",
      "guess": "HEARTS"
+    },
+    {
+     "word": "8A",
+     "guess": "MOYES"
+    },
+    {
+     "word": "2D",
+     "guess": "ARTETA"
     },
     {
      "word": "3D",
      "guess": "BURNHAM"
-    },
-    {
-     "word": "6A",
-     "guess": "MOSS"
-    },
-    {
-     "word": "8A",
-     "guess": "EPSTEIN"
-    },
-    {
-     "word": "5D",
-     "guess": "ASGARI"
-    },
-    {
-     "word": "4D",
-     "guess": "MEDSAFE"
-    },
-    {
-     "word": "1D",
-     "guess": "GRAMMYS"
     }
    ],
    "gave_up": false,
@@ -170,35 +170,35 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "GRAMMYS"
+     "word": "4D",
+     "guess": "EVERTON"
+    },
+    {
+     "word": "5A",
+     "guess": "TRIBE"
     },
     {
      "word": "6A",
-     "guess": "MOSS"
+     "guess": "NUSA"
     },
     {
-     "word": "5D",
-     "guess": "ASGARI"
-    },
-    {
-     "word": "2A",
-     "guess": "DUCKETT"
+     "word": "7A",
+     "guess": "COD"
     },
     {
      "word": "3D",
      "guess": "BURNHAM"
     },
     {
-     "word": "8A",
-     "guess": "EPSTEIN"
-    },
-    {
-     "word": "7A",
+     "word": "2D",
      "guess": ""
     },
     {
-     "word": "4D",
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
      "guess": ""
     }
    ],
@@ -214,30 +214,30 @@
     },
     {
      "word": "4D",
-     "guess": "MEDSAFE"
-    },
-    {
-     "word": "8A",
-     "guess": "EPSTEIN"
-    },
-    {
-     "word": "2A",
-     "guess": "DUCKETT"
+     "guess": "EVERTON"
     },
     {
      "word": "6A",
-     "guess": "MOSS"
-    },
-    {
-     "word": "5D",
-     "guess": ""
+     "guess": "NUSA"
     },
     {
      "word": "7A",
-     "guess": "HEARTS"
+     "guess": "FLE"
     },
     {
-     "word": "1D",
+     "word": "5A",
+     "guess": "TRIBE"
+    },
+    {
+     "word": "2D",
+     "guess": "ARTETA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
      "guess": ""
     }
    ],

@@ -1,54 +1,156 @@
 {
  "round": 1,
  "model": {
-  "in|headline": {
-   "a": 2.0,
-   "b": 1.0
+  "pooled": {
+   "in|headline": {
+    "a": 4.0,
+    "b": 1.0
+   },
+   "in|body": {
+    "a": 6.0,
+    "b": 1.0
+   },
+   "out|headline": {
+    "a": 6.0,
+    "b": 2.0
+   },
+   "out|body": {
+    "a": 4.0,
+    "b": 8.0
+   }
   },
-  "in|body": {
-   "a": 8.0,
-   "b": 1.0
+  "persona": {
+   "sports_fan": {
+    "in|headline": {
+     "a": 2.0,
+     "b": 0.0
+    },
+    "in|body": {
+     "a": 1.0,
+     "b": 0.0
+    },
+    "out|headline": {
+     "a": 0.0,
+     "b": 1.0
+    },
+    "out|body": {
+     "a": 2.0,
+     "b": 2.0
+    }
+   },
+   "entertainment_fan": {
+    "in|headline": {
+     "a": 1.0,
+     "b": 0.0
+    },
+    "in|body": {
+     "a": 2.0,
+     "b": 0.0
+    },
+    "out|headline": {
+     "a": 2.0,
+     "b": 0.0
+    },
+    "out|body": {
+     "a": 0.0,
+     "b": 3.0
+    }
+   },
+   "current_affairs_fan": {
+    "in|headline": {
+     "a": 0.0,
+     "b": 0.0
+    },
+    "in|body": {
+     "a": 2.0,
+     "b": 0.0
+    },
+    "out|headline": {
+     "a": 3.0,
+     "b": 0.0
+    },
+    "out|body": {
+     "a": 1.0,
+     "b": 2.0
+    }
+   }
   },
-  "out|headline": {
-   "a": 3.0,
-   "b": 1.0
-  },
-  "out|body": {
-   "a": 4.0,
-   "b": 11.0
+  "bias": {
+   "sports_fan": 0.0,
+   "entertainment_fan": 0.0,
+   "current_affairs_fan": 0.0
   }
  },
  "guidelines": [
   "Every clue must state a fact from the article it comes from, in your own words.",
-  "Never put the answer, or an obvious form of it, in the clue.",
-  "For headline words, ensure the headline explicitly contains or strongly implies the answer term.",
-  "For body words, make the factual detail distinct enough to point uniquely to the answer without requiring obscure background knowledge.",
-  "Avoid overly vague synonyms that lead non-expert personas to guess common false positives."
+  "Never put the answer, or an obvious form of it, in the clue."
  ],
  "has_data": true,
  "history": [
   {
    "round": 1,
    "solve_rates": {
-    "in|headline": 0.67,
-    "in|body": 0.89,
+    "in|headline": 0.8,
+    "in|body": 0.86,
     "out|headline": 0.75,
-    "out|body": 0.27
+    "out|body": 0.33,
+    "sports_fan": {
+     "in|headline": 0.87,
+     "in|body": 0.89,
+     "out|headline": 0.6,
+     "out|body": 0.42
+    },
+    "entertainment_fan": {
+     "in|headline": 0.84,
+     "in|body": 0.9,
+     "out|headline": 0.83,
+     "out|body": 0.19
+    },
+    "current_affairs_fan": {
+     "in|headline": 0.8,
+     "in|body": 0.9,
+     "out|headline": 0.86,
+     "out|body": 0.33
+    },
+    "bias": {
+     "sports_fan": 0.0,
+     "entertainment_fan": 0.0,
+     "current_affairs_fan": 0.0
+    }
    },
    "rates_before": {
     "in|headline": 0.5,
     "in|body": 0.5,
     "out|headline": 0.5,
-    "out|body": 0.5
+    "out|body": 0.5,
+    "sports_fan": {
+     "in|headline": 0.5,
+     "in|body": 0.5,
+     "out|headline": 0.5,
+     "out|body": 0.5
+    },
+    "entertainment_fan": {
+     "in|headline": 0.5,
+     "in|body": 0.5,
+     "out|headline": 0.5,
+     "out|body": 0.5
+    },
+    "current_affairs_fan": {
+     "in|headline": 0.5,
+     "in|body": 0.5,
+     "out|headline": 0.5,
+     "out|body": 0.5
+    },
+    "bias": {
+     "sports_fan": 0.0,
+     "entertainment_fan": 0.0,
+     "current_affairs_fan": 0.0
+    }
    },
-   "guidelines_added": [
-    "For headline words, ensure the headline explicitly contains or strongly implies the answer term.",
-    "For body words, make the factual detail distinct enough to point uniquely to the answer without requiring obscure background knowledge.",
-    "Avoid overly vague synonyms that lead non-expert personas to guess common false positives."
-   ],
+   "guidelines_added": [],
    "guidelines_dropped": [],
-   "diagnosis": "Current_affairs_fan performed well (7/8), while sports_fan and entertainment_fan struggled (3/8 each) because the body clues for current affairs and entertainment required too much niche inference outside their chosen full-read domains. When limited to headlines, personas missed body-only words entirely or guessed incorrectly due to vague paraphrasing.",
-   "change_summary": "Refined guidelines to ensure body clues are distinct and headline clues reliably map to actual headline text to help non-target personas guess correctly."
+   "diagnosis": "The personas performed well, all hitting the target range of 5-6 solved words. FALCONS and SHARD were solved by sports and entertainment fans respectively via body text access, while ASLEF and LOWELL were correctly restricted to the current affairs fan because they appeared only in the body of a current affairs article.",
+   "change_summary": "No guideline changes needed as all personas successfully met the target score range."
   }
  ]
 }

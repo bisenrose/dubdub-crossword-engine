@@ -1,110 +1,296 @@
 {
  "round": 3,
  "model": {
-  "in|headline": {
-   "a": 13.0,
-   "b": 1.0
+  "pooled": {
+   "in|headline": {
+    "a": 9.27,
+    "b": 1.0
+   },
+   "in|body": {
+    "a": 8.85,
+    "b": 2.4
+   },
+   "out|headline": {
+    "a": 17.049999999999997,
+    "b": 1.49
+   },
+   "out|body": {
+    "a": 6.569999999999999,
+    "b": 13.93
+   }
   },
-  "in|body": {
-   "a": 11.0,
-   "b": 3.0
+  "persona": {
+   "sports_fan": {
+    "in|headline": {
+     "a": 6.779999999999999,
+     "b": 0.0
+    },
+    "in|body": {
+     "a": 4.49,
+     "b": 0.7
+    },
+    "out|headline": {
+     "a": 1.0,
+     "b": 0.48999999999999994
+    },
+    "out|body": {
+     "a": 0.9799999999999999,
+     "b": 3.08
+    }
+   },
+   "entertainment_fan": {
+    "in|headline": {
+     "a": 0.48999999999999994,
+     "b": 0.0
+    },
+    "in|body": {
+     "a": 1.68,
+     "b": 0.7
+    },
+    "out|headline": {
+     "a": 7.779999999999999,
+     "b": 0.0
+    },
+    "out|body": {
+     "a": 1.7,
+     "b": 5.17
+    }
+   },
+   "current_affairs_fan": {
+    "in|headline": {
+     "a": 1.0,
+     "b": 0.0
+    },
+    "in|body": {
+     "a": 1.68,
+     "b": 0.0
+    },
+    "out|headline": {
+     "a": 7.27,
+     "b": 0.0
+    },
+    "out|body": {
+     "a": 2.8899999999999997,
+     "b": 4.68
+    }
+   }
   },
-  "out|headline": {
-   "a": 22.0,
-   "b": 4.0
-  },
-  "out|body": {
-   "a": 7.0,
-   "b": 18.0
+  "bias": {
+   "sports_fan": 0.6500000000000004,
+   "entertainment_fan": 0.1499999999999999,
+   "current_affairs_fan": 0.1499999999999997
   }
  },
  "guidelines": [
-  "Every clue must state a specific, unique fact from the source article.",
-  "Never put the answer, or a direct form of it, in the clue text.",
-  "For headline words, ensure the headline explicitly contains the answer term.",
-  "For body words, include a strong contextual anchor such as a unique organization name or specific event.",
-  "Avoid overly vague synonyms that lead non-expert personas to guess common words.",
-  "Ensure non-headline clues incorporate broader contextual framing so non-expert personas can deduce answers from general knowledge if they only read headlines."
+  "Every clue must state a fact from the article it comes from, in your own words.",
+  "Never put the answer, or an obvious form of it, in the clue.",
+  "Make body-text clues for current affairs more subtle and context-dependent to reduce easy solves.",
+  "Keep sports headline clues direct and clear so the sports fan can reliably hit the target score.",
+  "Make sports body-text clues slightly more obscure and less direct to reduce the sports fan's overall score."
  ],
  "has_data": true,
  "history": [
   {
    "round": 1,
    "solve_rates": {
-    "in|headline": 0.67,
-    "in|body": 0.89,
+    "in|headline": 0.8,
+    "in|body": 0.86,
     "out|headline": 0.75,
-    "out|body": 0.27
+    "out|body": 0.33,
+    "sports_fan": {
+     "in|headline": 0.87,
+     "in|body": 0.89,
+     "out|headline": 0.6,
+     "out|body": 0.42
+    },
+    "entertainment_fan": {
+     "in|headline": 0.84,
+     "in|body": 0.9,
+     "out|headline": 0.83,
+     "out|body": 0.19
+    },
+    "current_affairs_fan": {
+     "in|headline": 0.8,
+     "in|body": 0.9,
+     "out|headline": 0.86,
+     "out|body": 0.33
+    },
+    "bias": {
+     "sports_fan": 0.0,
+     "entertainment_fan": 0.0,
+     "current_affairs_fan": 0.0
+    }
    },
    "rates_before": {
     "in|headline": 0.5,
     "in|body": 0.5,
     "out|headline": 0.5,
-    "out|body": 0.5
+    "out|body": 0.5,
+    "sports_fan": {
+     "in|headline": 0.5,
+     "in|body": 0.5,
+     "out|headline": 0.5,
+     "out|body": 0.5
+    },
+    "entertainment_fan": {
+     "in|headline": 0.5,
+     "in|body": 0.5,
+     "out|headline": 0.5,
+     "out|body": 0.5
+    },
+    "current_affairs_fan": {
+     "in|headline": 0.5,
+     "in|body": 0.5,
+     "out|headline": 0.5,
+     "out|body": 0.5
+    },
+    "bias": {
+     "sports_fan": 0.0,
+     "entertainment_fan": 0.0,
+     "current_affairs_fan": 0.0
+    }
    },
-   "guidelines_added": [
-    "For headline words, ensure the headline explicitly contains or strongly implies the answer term.",
-    "For body words, make the factual detail distinct enough to point uniquely to the answer without requiring obscure background knowledge.",
-    "Avoid overly vague synonyms that lead non-expert personas to guess common false positives."
-   ],
+   "guidelines_added": [],
    "guidelines_dropped": [],
-   "diagnosis": "Current_affairs_fan performed well (7/8), while sports_fan and entertainment_fan struggled (3/8 each) because the body clues for current affairs and entertainment required too much niche inference outside their chosen full-read domains. When limited to headlines, personas missed body-only words entirely or guessed incorrectly due to vague paraphrasing.",
-   "change_summary": "Refined guidelines to ensure body clues are distinct and headline clues reliably map to actual headline text to help non-target personas guess correctly."
+   "diagnosis": "The personas performed well, all hitting the target range of 5-6 solved words. FALCONS and SHARD were solved by sports and entertainment fans respectively via body text access, while ASLEF and LOWELL were correctly restricted to the current affairs fan because they appeared only in the body of a current affairs article.",
+   "change_summary": "No guideline changes needed as all personas successfully met the target score range.",
+   "next_scores": "sports_fan 4/8, entertainment_fan 6/8, current_affairs_fan 7/8"
   },
   {
    "round": 2,
    "solve_rates": {
-    "in|headline": 0.89,
-    "in|body": 0.73,
-    "out|headline": 0.94,
-    "out|body": 0.21
+    "in|headline": 0.88,
+    "in|body": 0.68,
+    "out|headline": 0.88,
+    "out|body": 0.36,
+    "sports_fan": {
+     "in|headline": 0.95,
+     "in|body": 0.6,
+     "out|headline": 0.75,
+     "out|body": 0.29
+    },
+    "entertainment_fan": {
+     "in|headline": 0.89,
+     "in|body": 0.69,
+     "out|headline": 0.95,
+     "out|body": 0.3
+    },
+    "current_affairs_fan": {
+     "in|headline": 0.88,
+     "in|body": 0.8,
+     "out|headline": 0.95,
+     "out|body": 0.45
+    },
+    "bias": {
+     "sports_fan": -0.8,
+     "entertainment_fan": 0.25,
+     "current_affairs_fan": 0.85
+    }
    },
    "rates_before": {
-    "in|headline": 0.67,
-    "in|body": 0.89,
+    "in|headline": 0.8,
+    "in|body": 0.86,
     "out|headline": 0.75,
-    "out|body": 0.27
+    "out|body": 0.33,
+    "sports_fan": {
+     "in|headline": 0.87,
+     "in|body": 0.89,
+     "out|headline": 0.6,
+     "out|body": 0.42
+    },
+    "entertainment_fan": {
+     "in|headline": 0.84,
+     "in|body": 0.9,
+     "out|headline": 0.83,
+     "out|body": 0.19
+    },
+    "current_affairs_fan": {
+     "in|headline": 0.8,
+     "in|body": 0.9,
+     "out|headline": 0.86,
+     "out|body": 0.33
+    },
+    "bias": {
+     "sports_fan": 0.0,
+     "entertainment_fan": 0.0,
+     "current_affairs_fan": 0.0
+    }
    },
    "guidelines_added": [
-    "Every clue must state a specific, unique fact from the source article.",
-    "Never put the answer, or a direct form of it, in the clue text.",
-    "For headline words, ensure the headline explicitly contains the answer term.",
-    "For body words, include a strong contextual anchor (such as a unique organization name or specific event) to prevent false positives.",
-    "Avoid overly vague synonyms that lead non-expert personas to guess common words."
+    "Make body-text clues for current affairs more subtle and context-dependent to reduce easy solves.",
+    "Keep sports headline clues direct and clear so the sports fan can reliably hit the target score."
    ],
-   "guidelines_dropped": [
-    "Every clue must state a fact from the article it comes from, in your own words.",
-    "Never put the answer, or an obvious form of it, in the clue.",
-    "For headline words, ensure the headline explicitly contains or strongly implies the answer term.",
-    "For body words, make the factual detail distinct enough to point uniquely to the answer without requiring obscure background knowledge.",
-    "Avoid overly vague synonyms that lead non-expert personas to guess common false positives."
-   ],
-   "diagnosis": "The body words WADE and DERRICK were missed by almost all personas because they relied on body text details that lacked prominent contextual anchors for non-experts. Conversely, headline words were easily solved across all personas due to clear headline visibility.",
-   "change_summary": "Strengthened body word clues with more prominent contextual anchors to help non-expert personas identify them correctly."
+   "guidelines_dropped": [],
+   "diagnosis": "Current affairs fan scored 7/8 (too easy), largely because body-text clues like MISSION were easily guessable. Meanwhile, sports fan struggled at 4/8, partially due to obscure body clues like INFANTINO and misdirections on MYSHKIN which failed across all personas.",
+   "change_summary": "Added a guideline to make current affairs body clues more subtle to lower the current affairs fan's score.",
+   "next_scores": "sports_fan 8/8, entertainment_fan 5/8, current_affairs_fan 5/8"
   },
   {
    "round": 3,
    "solve_rates": {
-    "in|headline": 0.93,
+    "in|headline": 0.9,
     "in|body": 0.79,
-    "out|headline": 0.85,
-    "out|body": 0.28
+    "out|headline": 0.92,
+    "out|body": 0.32,
+    "sports_fan": {
+     "in|headline": 0.96,
+     "in|body": 0.83,
+     "out|headline": 0.85,
+     "out|body": 0.28
+    },
+    "entertainment_fan": {
+     "in|headline": 0.91,
+     "in|body": 0.76,
+     "out|headline": 0.97,
+     "out|body": 0.27
+    },
+    "current_affairs_fan": {
+     "in|headline": 0.92,
+     "in|body": 0.85,
+     "out|headline": 0.97,
+     "out|body": 0.36
+    },
+    "bias": {
+     "sports_fan": 0.65,
+     "entertainment_fan": 0.15,
+     "current_affairs_fan": 0.15
+    }
    },
    "rates_before": {
-    "in|headline": 0.89,
-    "in|body": 0.73,
-    "out|headline": 0.94,
-    "out|body": 0.21
+    "in|headline": 0.88,
+    "in|body": 0.68,
+    "out|headline": 0.88,
+    "out|body": 0.36,
+    "sports_fan": {
+     "in|headline": 0.95,
+     "in|body": 0.6,
+     "out|headline": 0.75,
+     "out|body": 0.29
+    },
+    "entertainment_fan": {
+     "in|headline": 0.89,
+     "in|body": 0.69,
+     "out|headline": 0.95,
+     "out|body": 0.3
+    },
+    "current_affairs_fan": {
+     "in|headline": 0.88,
+     "in|body": 0.8,
+     "out|headline": 0.95,
+     "out|body": 0.45
+    },
+    "bias": {
+     "sports_fan": -0.8,
+     "entertainment_fan": 0.25,
+     "current_affairs_fan": 0.85
+    }
    },
    "guidelines_added": [
-    "For body words, include a strong contextual anchor such as a unique organization name or specific event.",
-    "Ensure non-headline clues incorporate broader contextual framing so non-expert personas can deduce answers from general knowledge if they only read headlines."
+    "Make sports body-text clues slightly more obscure and less direct to reduce the sports fan's overall score."
    ],
-   "guidelines_dropped": [
-    "For body words, include a strong contextual anchor (such as a unique organization name or specific event) to prevent false positives."
-   ],
-   "diagnosis": "The sports_fan solved all words because they read sports full articles and correctly guessed or knew the rest, while the entertainment_fan and current_affairs_fan struggled on body words and specific headline clues due to lack of contextual anchors or overly obscure facts outside their reading scope.",
-   "change_summary": "Added a guideline to ensure body clues incorporate broader contextual framing to help non-expert personas."
+   "guidelines_dropped": [],
+   "diagnosis": "The sports_fan scored 8/8, which is above the 5-6 target, driven by too many easy sports body and headline clues. Meanwhile, entertainment_fan and current_affairs_fan both hit the target cleanly at 5/8, showing that the current affairs adjustment from last round worked well.",
+   "change_summary": "Added a guideline to make sports body-text clues slightly more obscure to lower the sports fan's score back down to the target range."
   }
  ]
 }
