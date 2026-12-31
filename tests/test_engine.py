@@ -83,3 +83,20 @@ def test_clue_rule_matches_dubdub():
     from crossword_engine.creator import _gives_away
     assert _gives_away("ART", "A fresh start for the club")   # hidden inside a word
     assert not _gives_away("WICKET", "It fell on the last ball")
+
+
+def test_retries_with_shorter_words_when_grid_fails():
+    from crossword_engine import creator
+    calls = []
+
+    class LongThenShort(FakeLLM):
+        def json(self, prompt, temperature=0.0):
+            if "TASK: CANDIDATES" in prompt:
+                calls.append("short" if "Prefer SHORT" in prompt else "normal")
+                if calls[-1] == "normal":
+                    return {"entries": []}       # first pass: nothing usable
+            return super().json(prompt, temperature)
+
+    arts = fake_news("2026-12-18")
+    puzzle, _ = creator.make_puzzle(LongThenShort(), creator.new_state(), arts, "2026-12-18", "r", seed=0)
+    assert "short" in calls and len(puzzle["words"]) == 8
