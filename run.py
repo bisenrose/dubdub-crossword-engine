@@ -38,6 +38,10 @@ def summary(plays):
             "distance_from_target": round(sum(band_distance(v) for v in solved.values()), 2)}
 
 
+def pooled(r):
+    return {k: v for k, v in r.items() if "|" in k}
+
+
 def write_log(entries, path_md, title):
     lines = [f"# {title}", "",
              f"Target: each persona solves {TARGET[0]}-{TARGET[1]} of 8. "
@@ -58,7 +62,8 @@ def write_log(entries, path_md, title):
         if ch:
             lines += [f"- What the creator changed after this round: {ch['change_summary']}",
                       f"  - Diagnosis: {ch['diagnosis']}",
-                      f"  - Solve-rate estimates: {ch['rates_before']} -> {ch['solve_rates']}",
+                      f"  - Pooled solve rates: {pooled(ch['rates_before'])} -> {pooled(ch['solve_rates'])}",
+                      f"  - Per-persona correction (actual minus simulated): {ch['solve_rates']['bias']}",
                       f"  - Guidelines added: {ch['guidelines_added'] or 'none'}",
                       f"  - Guidelines dropped: {ch['guidelines_dropped'] or 'none'}"]
     path_md.parent.mkdir(parents=True, exist_ok=True)
