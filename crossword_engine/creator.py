@@ -11,12 +11,16 @@ import re
 
 from . import grid as G
 from . import learner
-from .config import MAX_LEN, MIN_LEN, N_WORDS, TOPICS
+from .config import MAX_LEN, MIN_LEN, N_WORDS, TARGET, TOPICS
 
 START_GUIDELINES = [
     "Every clue must state a fact from the article it comes from, in your own words.",
     "Never put the answer, or an obvious form of it, in the clue.",
 ]
+
+
+MAX_EXTRA = 4      # guidelines the creator may write on top of the fixed START_GUIDELINES
+MAX_CHANGES = 2    # at most this many guideline edits per round, so a change can be judged
 
 
 def new_state():
@@ -118,9 +122,13 @@ def make_puzzle(llm, state, articles, date, puzzle_id, seed=0):
     return {"puzzle_id": puzzle_id, "news_date": date, "grid": G.to_rows(g), "words": words}, plan
 
 
+def _verdict(n):
+    lo, hi = TARGET
+    return "too easy" if n > hi else "too hard" if n < lo else "on target"
+
+
 def reflect(llm, state, puzzle, plays):
-    """Read how each persona played and rewrite the clue guidelines."""
-    by_id = {w["id"]: w for w in puzzle["words"]}
+    """Read how each persona played and edit the clue guidelines (small, judged changes)."""
     lines = []
     for w in puzzle["words"]:
         res = []
@@ -129,8 +137,11 @@ def reflect(llm, state, puzzle, plays):
             res.append(f"{p['persona']}: " + ("not tried (gave up)" if att is None else
                        ("solved" if att["guess"] == w["answer"] else f"missed ('{att['guess'] or '-'}')")))
         lines.append(f"{w['id']} {w['answer']} [{w['type']}] clue: \"{w['clue']}\" -> " + "; ".join(res))
-    scores = ", ".join(f"{p['persona']} {p['words_solved']}/8" + (" (gave up)" if p["gave_up"] else "")
-                       for p in plays)
+    scores = ", ".join(f"{p['persona']} {p['words_solved']}/8 = {_verdict(p['words_solved'])}"
+                       + (" (gave up)" if p["gave_up"] else "") for p in plays)
+    past = [f"round {h['round']}: changed \"{h['change_summary']}\"; next round: {h.get('next_scores', '?')}"
+            for h in state["history"][-3:]]
+    extra = [g for g in state["guidelines"] if g not in START_GUIDELINES]
     prompt = f"""TASK: REFLECT
 You are improving a news crossword creator. Target: each persona solves 5 or 6 of 8 words.
 Personas read full articles only on their own topic and just headlines for everything else.
@@ -140,29 +151,45 @@ This round: {scores}
 Per word:
 {chr(10).join(lines)}
 
-Current clue-writing guidelines:
-{chr(10).join('- ' + g for g in state['guidelines'])}
+Your earlier changes and what happened after them:
+{chr(10).join(past) or "(none yet)"}
 
-Diagnose why clues were too easy or too hard for whom, then return improved guidelines
-(at most 6, short and concrete; keep ones that worked). Don't change the word mix: that is
-handled separately. Return JSON:
+Fixed rules (always kept, do not repeat them):
+{chr(10).join('- ' + g for g in START_GUIDELINES)}
+Your extra guidelines now:
+{chr(10).join('- ' + g for g in extra) or "(none)"}
+
+Diagnose which clues were too easy or too hard, and for whom. Then return your extra guidelines
+(at most {MAX_EXTRA}), changing at most {MAX_CHANGES} of them, so the effect can be judged next round.
+Push in the direction the scores say: if personas were too easy, make clues for the words
+they solved less direct; if too hard, more direct. Don't undo a change that worked.
+Don't change the word mix: that is handled separately. Return JSON:
 {{"diagnosis": "<2-3 sentences>", "guidelines": ["..."], "change_summary": "<one line>"}}"""
     out = llm.json(prompt, temperature=0.4)
-    new = [str(g).strip() for g in out.get("guidelines", []) if str(g).strip()][:6]
-    return (new or state["guidelines"]), str(out.get("diagnosis", "")), str(out.get("change_summary", ""))
+    new = [str(g).strip() for g in out.get("guidelines", []) if str(g).strip()]
+    new = [g for g in new if g not in START_GUIDELINES][:MAX_EXTRA]
+    if not out.get("guidelines"):
+        new = extra
+    added = [g for g in new if g not in extra]
+    if len(added) > MAX_CHANGES:                 # enforce the limit, don't just ask for it
+        keep = set(added[:MAX_CHANGES])
+        new = [g for g in new if g in extra or g in keep]
+    return START_GUIDELINES + new, str(out.get("diagnosis", "")), str(out.get("change_summary", ""))
 
 
 def learn(llm, state, puzzle, plays, plan):
     """One self-improvement step: update the solve model and the guidelines."""
-    before = json.loads(json.dumps(state["model"]))
-    learner.update(state["model"], puzzle["words"], plays)
+    before = learner.rates(state["model"])
+    if state["history"]:                          # how the last change played out
+        state["history"][-1]["next_scores"] = ", ".join(
+            f"{p['persona']} {p['words_solved']}/8" for p in plays)
+    learner.update(state["model"], puzzle["words"], plays, plan.get("predicted_solves"))
     state["has_data"] = True
     guidelines, diagnosis, summary = reflect(llm, state, puzzle, plays)
     old = state["guidelines"]
     state["guidelines"] = guidelines
-    rates = {k: round(v["a"] / (v["a"] + v["b"]), 2) for k, v in state["model"].items()}
-    entry = {"round": state["round"], "solve_rates": rates,
-             "rates_before": {k: round(v["a"] / (v["a"] + v["b"]), 2) for k, v in before.items()},
+    entry = {"round": state["round"], "solve_rates": learner.rates(state["model"]),
+             "rates_before": before,
              "guidelines_added": [g for g in guidelines if g not in old],
              "guidelines_dropped": [g for g in old if g not in guidelines],
              "diagnosis": diagnosis, "change_summary": summary}
